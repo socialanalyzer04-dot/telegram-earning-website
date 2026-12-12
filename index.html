@@ -17,6 +17,16 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Telegram Earning — Simple daily earning options">
 <meta name="twitter:description" content="Hand-picked daily earning options from the Telegram channel, in one place. Every option clearly says what the work is, how much you can earn, and how the money comes out.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"Telegram Earning","url":"https://telegram-earning-website.vercel.app/","description":"Hand-picked daily earning options from the Telegram channel, in one place. Every option clearly says what the work is, how much you can earn, and how the money comes out.","inLanguage":["en","bn","hi","fil","id","zh","ru","ur"],"sameAs":["https://t.me/+s3GFwEYN0E1lMGQ9","https://t.me/noxvaita"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is it free to start?","acceptedAnswer":{"@type":"Answer","text":"Yes. Nothing listed here needs a deposit to start. Never pay a fee to unlock a withdrawal, and never share your seed phrase, UPI PIN or OTP."}},
+{"@type":"Question","name":"Can I receive PayPal in Bangladesh?","acceptedAnswer":{"@type":"Answer","text":"No. PayPal cannot be received in Bangladesh, so on Pawns.app use the Bitcoin or gift card option there instead."}},
+{"@type":"Question","name":"I am a new joiner. Can I claim the airdrops listed?","acceptedAnswer":{"@type":"Answer","text":"No. The Jumper, Saturn Credit, Variational and Predict.fun items are for eligible existing users only. New joiners get nothing from them, and any site asking you to claim Saturn Credit (STRN) is a scam."}},
+{"@type":"Question","name":"How much can I earn?","acceptedAnswer":{"@type":"Answer","text":"This is pocket money and side income, not a salary. Pawns.app pays about $0.20 per GB plus surveys of $0.25-$2, with a $5 minimum withdrawal. PollPe pays coins per survey, with a minimum withdrawal of Rs 50 in India or $5 outside India."}}
+]}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Hind:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
@@ -165,6 +175,14 @@ details p{font-size:15.5px;margin-top:6px}
 
 html[lang="ur"] body{font-family:"Noto Nastaliq Urdu","Hind",sans-serif;line-height:2.1}
 html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3{font-family:"Noto Nastaliq Urdu",sans-serif;line-height:2.3}
+.banner-mid{background:linear-gradient(150deg,var(--navy) 0%,#114a7d 70%,#1773ad 100%);color:#fff;border-radius:22px;padding:26px 22px;margin-top:30px;box-shadow:var(--shadow)}
+.banner-mid h2{font-size:clamp(24px,5vw,32px);font-weight:800}
+.banner-mid p{color:#d7e9f9;margin-top:6px;max-width:620px}
+.banner-mid .hero-cta{margin-top:16px}
+.new-task{border-color:var(--green)}
+.src{font-size:14.5px;color:var(--muted)}
+.faq details{border:1.5px solid var(--line);background:var(--surface);border-radius:14px;padding:6px 18px 12px;margin-bottom:10px}
+.faq summary{font-size:17px}
 footer{margin-top:36px;background:var(--navy);color:#c6def3;padding:26px 0 34px;font-size:15px}
 footer b{color:#fff}
 footer a{color:#8fd6ff;font-weight:700}
@@ -175,7 +193,7 @@ footer .wrap{display:grid;gap:8px}
 <body>
 
 <div class="strip"><div class="wrap">
-  <span><b data-i18n="stripDate">11 December 2026</b> <span data-i18n="stripUpdate">update</span> · <span data-i18n="stripGlobal">For a global audience — India, Bangladesh, Philippines, USA, Pakistan, Nepal, Russia &amp; more</span></span>
+  <span><b data-i18n="stripDate">12 December 2026</b> <span data-i18n="stripUpdate">update</span> · <span data-i18n="stripGlobal">For a global audience — India, Bangladesh, Philippines, USA, Pakistan, Nepal, Russia &amp; more</span></span>
   <div class="langs" role="group" aria-label="Language">
     <span class="lbl" data-i18n="langLabel">Language:</span>
     <button class="lang-btn" data-lang="en" aria-pressed="true">English</button>
@@ -210,7 +228,7 @@ footer .wrap{display:grid;gap:8px}
   <!-- TODAY'S OFFER -->
   <section id="today">
     <div class="sec-head">
-      <h2 data-i18n="todayH">Today's offer — 11 December</h2>
+      <h2 data-i18n="todayH">Featured offer — 12 December</h2>
       <p data-i18n="todaySub">Try this one first. The money is small, but the first withdrawal comes quickly — that's where trust starts.</p>
     </div>
     <article class="today">
@@ -255,6 +273,47 @@ footer .wrap{display:grid;gap:8px}
     </article>
   </section>
 
+
+  <!-- NEW TASK: PollPe -->
+  <section id="new-task">
+    <div class="sec-head">
+      <h2 data-i18n="newH">New today — PollPe</h2>
+      <p data-i18n="newSub">A free survey app, live in India and globally. Pocket money only — read the honest catch before joining.</p>
+    </div>
+    <article class="today new-task">
+      <div class="today-top">
+        <h3>PollPe</h3>
+        <div>
+          <span class="pill pill-green" data-i18n="st_new">New · Live</span>
+          <span class="pill pill-green" data-i18n="rg_indiaGlobal">India + Global</span>
+          <span class="pill pill-line" data-i18n="free">Free</span>
+        </div>
+      </div>
+      <div class="today-body">
+        <p style="font-weight:600;font-size:18px">Answer surveys and quick daily polls, earn coins.</p>
+        <div class="today-grid" style="margin-top:16px">
+          <div class="fact">
+            <h4 data-i18n="whatWork">What is the work?</h4>
+            <p>Fill in your profile, then answer paid surveys and quick daily polls. Easier option: just do the daily polls and the app / game offers.</p>
+          </div>
+          <div class="fact">
+            <h4 data-i18n="howMuch">How much will you earn?</h4>
+            <p class="big">Coins <span style="font-size:15px;font-weight:600">per survey</span></p>
+            <p>The amount varies by survey. This is pocket money, not a salary.</p>
+          </div>
+          <div class="fact">
+            <h4 data-i18n="howWithdraw">How do you withdraw?</h4>
+            <p class="big">₹50 / $5</p>
+            <p>Minimum withdrawal ₹50 in India (UPI / bank), $5 outside India (PayPal / Amazon.com gift card).</p>
+          </div>
+        </div>
+        <div class="note note-green"><b>Referral:</b> You and your friend both earn a bonus on their first cashout — check the Refer &amp; Earn screen in the app for the exact amount. Join: <b>[APNA LINK YAHAN]</b></div>
+        <div class="note note-amber"><b>Honest catch:</b> Many surveys will screen you out, and some days there are no surveys at all. Never pay a fee to unlock a withdrawal, and never share your UPI PIN or OTP with anyone.</div>
+        <p class="src" style="margin-top:12px">Source: <a href="https://pollpe.app/help/withdrawals" target="_blank" rel="noopener">PollPe Help Center — withdrawals</a></p>
+      </div>
+    </article>
+  </section>
+
   <!-- OPTIONS -->
   <section id="options">
     <div class="sec-head">
@@ -280,6 +339,100 @@ footer .wrap{display:grid;gap:8px}
     <div class="empty" id="empty" hidden data-i18n="empty">No options in this filter yet. Try another filter — new options keep coming on the channel.</div>
   </section>
 
+
+  <!-- AIRDROPS & CLAIMS -->
+  <section id="airdrops">
+    <div class="sec-head">
+      <h2 data-i18n="airH">Airdrops &amp; claims — eligible users only</h2>
+      <p data-i18n="airSub">New joiners get nothing from these. If you were not already eligible, do not join, deposit or pay anything for them.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-top"><h3>Jumper — JUMP choice</h3><span class="pill pill-amber">Choose by 18 Dec</span></div>
+        <p class="kaam">50M JUMP (5% of supply) for 7,748 users who held Loyalty Pass level 17+ at the 1 Dec snapshot.</p>
+        <p class="earn">Red Pill or Blue Pill — choose by 18 Dec 2026, 21:00 (UTC+8)<span>Choosing is not claiming — claim separately on TGE day</span></p>
+        <div class="meta"><span class="pill pill-red">Eligible only — new joiners get nothing</span></div>
+        <details><summary data-i18n="readDetail">Read full details</summary><p><b>Red Pill:</b> full amount unlocked at TGE. <b>Blue Pill:</b> part at TGE, the rest over 4 months, plus a redistributed share of unclaimed tokens. No choice made = Red Pill by default.<br><b>Honest catch:</b> Only the 7,748 snapshot users are eligible — joining now gets you nothing. Use official pages only and never share your seed phrase.<br><span class=src>Source: KuCoin News</span></p></details>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>Saturn Credit (STRN)</h3><span class="pill pill-red">No claim exists</span></div>
+        <p class="kaam">Launched 9 Dec on Binance Alpha. The initial airdrop was already sent automatically to registered wallets — only users who registered 9–16 Nov.</p>
+        <p class="earn">There is NO manual claim<span>Any site asking you to claim STRN is a scam</span></p>
+        <div class="meta"><span class="pill pill-red">Eligible only — new joiners get nothing</span></div>
+        <details><summary data-i18n="readDetail">Read full details</summary><p><b>Warning:</b> No manual claim exists. Any site asking you to claim STRN is a scam — do not connect your wallet there.<br><b>Vesting:</b> The rest vests over 12 months (40% at month 3, 20% each at months 6, 9 and 12). Keeping it needs monthly Season 3 Titan Points, first cutoff 1 Jan 2027 00:00 — Season 1 YT holders are exempt.<br><b>Honest catch:</b> Titan Points need depositing capital, and you can lose money. Not available in the US / EU / EEA.<br><span class=src>Source: Airdrops.io</span></p></details>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>Variational (VAR)</h3><span class="pill pill-amber">Register by 27 Feb 2027</span></div>
+        <p class="kaam">Registration is open in the Omni app since 1 Dec. 32% of supply is for points holders; you need at least 1 point.</p>
+        <p class="earn">Register / sign terms before 27 Feb 2027, 00:00 UTC<span>Miss the deadline and you lose your allocation</span></p>
+        <div class="meta"><span class="pill pill-red">Points holders only — new joiners get nothing free</span></div>
+        <details><summary data-i18n="readDetail">Read full details</summary><p><b>TGE:</b> Target Q4 2026, not yet announced.<br><b>Honest catch:</b> Points come from trading with real funds. Leveraged trading can lose your full deposit — this is not free money, and do not trade only for points. Not available in the US, Canada and other restricted places.<br><span class=src>Source: Bitrue guide</span></p></details>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>Predict.fun — claim open</h3><span class="pill pill-red">Claim open</span></div>
+        <p class="kaam">CLAIM OPEN since 11 Dec 09:00 UTC: 70M PREDICT (7% of 1B supply) for eligible Season 1 users only.</p>
+        <p class="earn">Choose 35% instant, or 100% over 12 months<span>Unclaimed tokens are lost after about 30 days</span></p>
+        <div class="meta"><span class="pill pill-red">Eligible Season 1 only — new joiners get nothing</span></div>
+        <details><summary data-i18n="readDetail">Read full details</summary><p><b>How:</b> Official predict.fun page only. Never share your seed phrase and never pay to unlock a claim.<br><b>News:</b> Binance and KuCoin spot listed PREDICT on 11 Dec. Backed by YZi Labs (reported).</p></details>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>Anichess Season 11 Blitz</h3><span class="pill pill-amber">Live until 27 Dec</span></div>
+        <p class="kaam">Free ranked Blitz chess (5+3) with a spell-ban draft, live until 27 Dec 2026. Playoffs 21–27 Dec. Created by Animoca Brands with Chess.com.</p>
+        <p class="earn">600,000 CHECK prize pool — top players only<span>Tue / Thu 13:00 UTC tournaments, top 10 paid</span></p>
+        <div class="meta"><span class="pill pill-red">Free to play — prizes for top players only</span></div>
+        <details><summary data-i18n="readDetail">Read full details</summary><p><b>Honest catch:</b> Prizes go to top players only, not everyone. Gambit Mode needs a CHECK buy-in — avoid it for free play.</p></details>
+      </article>
+    </div>
+  </section>
+
+  <!-- MIDDLE BANNER -->
+  <div class="banner-mid">
+    <h2 data-i18n="ctaOwner">Owner: @noxvaita</h2>
+    <p data-i18n="bannerOwnerSub">Questions about any option, or a link that looks fake? Message the owner before you join or pay anything.</p>
+    <div class="hero-cta">
+      <a class="btn btn-owner" href="https://t.me/noxvaita" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20.5c1.2-3.4 4-5 7.5-5s6.3 1.6 7.5 5"/></svg><span data-i18n="msgOwner">Message @noxvaita</span></a>
+      <a class="btn btn-channel" href="https://t.me/+s3GFwEYN0E1lMGQ9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 19 19.3c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.5.4-.9.4l.3-4.6L18.5 7c.4-.3-.1-.5-.6-.2L7.6 13.3 3.2 11.9c-1-.3-1-1 .2-1.4l17.3-6.7c.8-.3 1.5.2 1.2.8z"/></svg><span data-i18n="ctaJoin">Join the Telegram channel</span></a>
+    </div>
+  </div>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="sec-head">
+      <h2 data-i18n="newsH">Earning &amp; airdrop news</h2>
+      <p data-i18n="newsSub">Listings, deadlines and expired quests — clearly marked, so nobody joins something that is already over.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-top"><h3>Predict.fun $PREDICT TGE</h3><span class="pill pill-blue">11 Dec 2026</span></div>
+        <p class="kaam">$PREDICT TGE was on 11 Dec 2026 and claims are open for eligible Season 1 users. Binance and KuCoin spot listed it the same day.</p>
+        <p class="earn">Only 16% of 1B unlocked at the start<span>Team / backer tokens locked 24 months, then vest over 3 years</span></p>
+        <div class="meta"><span class="pill pill-red">News — not financial advice</span></div>
+        <details><summary data-i18n="readDetail">Read full details</summary><p><b>Honest catch:</b> The price is volatile and can fall. This is news, not financial advice — do not buy only because of a listing.</p></details>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>Forte Protocol / Galxe quest</h3><span class="pill pill-red">Expired — claim by 15 Dec</span></div>
+        <p class="kaam">Galxe Quest participation ended 5 Dec 2026. Galxe is winding down Quest / ID / Passport and moving to Gravity.</p>
+        <p class="earn">Earned rewards must be claimed by 15 Dec 2026<span>After 15 Dec the site is read-only</span></p>
+        <div class="meta"><span class="pill pill-red">Expired — new users cannot join</span></div>
+        <details><summary data-i18n="readDetail">Read full details</summary><p><b>Warning:</b> This is expired and not joinable. If you already earned rewards, claim by 15 Dec from official pages only. Beware fake claim links — never share your seed phrase.</p></details>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>Gno.land GNOT on MEXC</h3><span class="pill pill-line">Listed 11 Dec</span></div>
+        <p class="kaam">GNOT listed on MEXC spot on 11 Dec at 10:00 UTC. MEXC Airdrop+ campaign runs 10–20 Dec 2026.</p>
+        <p class="earn">Campaign pool: 1,351,500 GNOT + 20,000 USDT<span>Deposit / trading tasks — no guaranteed payout</span></p>
+        <div class="meta"><span class="pill pill-red">Trading news — not free earning</span></div>
+        <details><summary data-i18n="readDetail">Read full details</summary><p><b>Honest catch:</b> This is trading and deposit-task news, not free earning. Trading can lose money and no payout is guaranteed.</p></details>
+      </article>
+      <article class="card">
+        <div class="card-top"><h3>Gotchi Battler Genesis</h3><span class="pill pill-red">Ends today, 12 Dec</span></div>
+        <p class="kaam">The Genesis series ran 5–12 Dec 2026 and ends today, 12 Dec. Free desktop auto-battler with 5 free Spirits.</p>
+        <p class="earn">Prizes in ETH / GHST — skill-based, top players only<span>Do not treat this as a new opportunity</span></p>
+        <div class="meta"><span class="pill pill-red">Ending today — not a fresh start</span></div>
+        <details><summary data-i18n="readDetail">Read full details</summary><p><b>Honest catch:</b> The series is ending today, so do not start expecting the full run. Prizes go to top players only.</p></details>
+      </article>
+    </div>
+  </section>
+
   <!-- CALENDAR -->
   <section>
     <div class="sec-head">
@@ -288,18 +441,18 @@ footer .wrap{display:grid;gap:8px}
     </div>
     <div class="cal">
       <div class="day today-day">
-        <div class="date" data-i18n="cal1Date">11 Dec — Today</div>
-        <div class="what">Pawns.app</div>
+        <div class="date" data-i18n="cal1Date">12 Dec — Today</div>
+        <div class="what" data-i18n="cal1What">PollPe (new) + Pawns.app pinned</div>
         <p data-i18n="cal1">Share internet in the background + surveys. First withdrawal at $5.</p>
       </div>
       <div class="day">
-        <div class="date" data-i18n="cal2Date">12 Dec — Tomorrow</div>
+        <div class="date" data-i18n="cal2Date">13 Dec — Tomorrow</div>
         <div class="what" data-i18n="cal2What">GPay referral</div>
         <p data-i18n="cal2">For India. Invite a friend and you both benefit — details in tomorrow's post.</p>
       </div>
       <div class="day">
-        <div class="date">13 Dec</div>
-        <div class="what">SproutGigs</div>
+        <div class="date" data-i18n="cal3Date">14 Dec</div>
+        <div class="what" data-i18n="cal3What">SproutGigs</div>
         <p data-i18n="cal3">Small online tasks. What the work is and how the money comes out will be clearly written in the post.</p>
       </div>
     </div>
@@ -334,11 +487,23 @@ footer .wrap{display:grid;gap:8px}
     <div class="note note-green" style="margin-top:14px" data-i18n-html="channelRule"></div>
   </section>
 
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="sec-head">
+      <h2 data-i18n="faqH">Common questions</h2>
+    </div>
+    <details><summary>Is it free to start?</summary><p>Yes. Nothing listed here needs a deposit to start. Never pay a fee to unlock a withdrawal, and never share your seed phrase, UPI PIN or OTP.</p></details>
+    <details><summary>Can I receive PayPal in Bangladesh?</summary><p>No. PayPal cannot be received in Bangladesh, so on Pawns.app use the Bitcoin or gift card option there instead.</p></details>
+    <details><summary>I am a new joiner. Can I claim the airdrops listed?</summary><p>No. The Jumper, Saturn Credit, Variational and Predict.fun items are for eligible existing users only. New joiners get nothing from them, and any site asking you to claim Saturn Credit (STRN) is a scam.</p></details>
+    <details><summary>How much can I earn?</summary><p>This is pocket money and side income, not a salary. Pawns.app pays about $0.20 per GB plus surveys of $0.25–$2, with a $5 minimum withdrawal. PollPe pays coins per survey, with a minimum withdrawal of ₹50 in India or $5 outside India.</p></details>
+  </section>
+
 </main>
 
 <footer><div class="wrap">
   <p><b>Telegram Earning</b> — <span data-i18n="foot1">8,000+ subscribers — India, Bangladesh, Philippines, USA, Pakistan, Nepal, Russia &amp; worldwide.</span></p>
-  <p data-i18n="foot2">Last updated: 11 December 2026. Companies can change rates and rules anytime — check once on the app / site yourself before joining.</p>
+  <p data-i18n="foot2">Last updated: 12 December 2026. Companies can change rates and rules anytime — check once on the app / site yourself before joining.</p>
   <p data-i18n="foot3">The channel may earn commission from referral links; your money is not reduced. This is side income, not a salary replacement.</p>
   <div class="foot-links">
     <a class="btn btn-channel" href="https://t.me/+s3GFwEYN0E1lMGQ9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 19 19.3c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.5.4-.9.4l.3-4.6L18.5 7c.4-.3-.1-.5-.6-.2L7.6 13.3 3.2 11.9c-1-.3-1-1 .2-1.4l17.3-6.7c.8-.3 1.5.2 1.2.8z"/></svg><span data-i18n="ctaJoin">Join the Telegram channel</span></a>
@@ -349,15 +514,15 @@ footer .wrap{display:grid;gap:8px}
 <script>
 var T = {
 en:{
- stripDate:"11 December 2026",stripUpdate:"update",stripGlobal:"For a global audience — India, Bangladesh, Philippines, USA, Pakistan, Nepal, Russia & more",langLabel:"Language:",
+ stripDate:"12 December 2026",stripUpdate:"update",stripGlobal:"For a global audience — India, Bangladesh, Philippines, USA, Pakistan, Nepal, Russia & more",langLabel:"Language:",
  heroTag:"Hand-picked earning options from the Telegram channel, in one place",
  heroH1a:"Daily earning,",heroH1b:"without the hassle.",
  heroSub:"Every option clearly says what the work is, how much you can earn, and how the money comes out. No big fake promises — just what's true.",
  ctaToday:"See today's offer ↓",ctaJoin:"Join the Telegram channel",ctaOwner:"Owner: @noxvaita",
  statSubs:"channel subscribers",statMin:"today's offer min. withdrawal",statFree:"cost to get started",
- todayH:"Today's offer — 11 December",
+ todayH:"Featured offer — 12 December",
  todaySub:"Try this one first. The money is small, but the first withdrawal comes quickly — that's where trust starts.",
- st_today:"Today's post",rg_global:"Global",free:"Free",
+ st_today:"Featured / pinned",rg_global:"Global",free:"Free",
  pawnsLine:"Do nothing, still earn — surveys included.",
  whatWork:"What is the work?",howMuch:"How much will you earn?",howWithdraw:"How do you withdraw?",
  pawnsWork:"The app runs in the background on your phone / computer and shares your unused internet. You can also take surveys and try games — pick what you like. Don't use a VPN / proxy, and it's one device per household.",
@@ -374,12 +539,12 @@ en:{
  f_all:"All",f_global:"Global",f_india:"Works in India",f_bd:"Works in Bangladesh",f_ph:"Works in Philippines",f_us:"Works in USA",f_pk:"Works in Pakistan",f_np:"Works in Nepal",f_ru:"Works in Russia",f_free:"Free to start",f_game:"Games",f_referral:"Referral",
  empty:"No options in this filter yet. Try another filter — new options keep coming on the channel.",
  readDetail:"Read full details",freeStart:"Free to start",game:"Game",referral:"Referral",
- st_series:"Series until 12 Dec",st_season:"Season until 20 Dec",st_claim:"Claim only",st_tomorrow:"Tomorrow, 12 Dec post",
- st_dec13:"13 Dec post",st_referral:"Referral pick",st_skill:"Skill-based",
+ st_series:"Ends today, 12 Dec",st_season:"Season until 27 Dec",st_claim:"Claim only",st_tomorrow:"Tomorrow, 13 Dec post",
+ st_dec13:"14 Dec post",st_referral:"Referral pick",st_skill:"Skill-based",
  rg_india:"India only",rg_eligible:"Eligible users only",rg_indiaBd:"India — Bangladesh not confirmed",
  calH:"Next 3 days' plan",calSub:"One post a day. Anything you miss today will be right here before tomorrow's post.",
- cal1Date:"11 Dec — Today",cal1:"Share internet in the background + surveys. First withdrawal at $5.",
- cal2Date:"12 Dec — Tomorrow",cal2What:"GPay referral",cal2:"For India. Invite a friend and you both benefit — details in tomorrow's post.",
+ cal1Date:"12 Dec — Today",cal1:"New: PollPe surveys (India + Global, min. ₹50 / $5). Pawns.app stays featured — first withdrawal at $5.",
+ cal2Date:"13 Dec — Tomorrow",cal2What:"GPay referral",cal2:"For India. Invite a friend and you both benefit — details in tomorrow's post.",
  cal3:"Small online tasks. What the work is and how the money comes out will be clearly written in the post.",
  trustH:"How the money comes out — and how to avoid scams",
  trustSub:"Read both lists before joining anything. It takes 2 minutes and saves your money.",
@@ -395,19 +560,20 @@ en:{
  sc4t:"“Guaranteed big money daily” promises",sc4:"Whoever promises guaranteed big money is telling the biggest lie.",
  channelRule:"<b>Channel rule:</b> Nothing here needs a deposit to start. Where not everyone gets paid (like game tournaments), it says so clearly. Withdrawal proof will appear here only when it's on the channel — never a fake screenshot.",
  foot1:"8,000+ subscribers — India, Bangladesh, Philippines, USA, Pakistan, Nepal, Russia & worldwide.",footChannel:"Channel:",
- foot2:"Last updated: 11 December 2026. Companies can change rates and rules anytime — check once on the app / site yourself before joining.",
- foot3:"The channel may earn commission from referral links; your money is not reduced. This is side income, not a salary replacement."
+ foot2:"Last updated: 12 December 2026. Companies can change rates and rules anytime — check once on the app / site yourself before joining.",
+ foot3:"The channel may earn commission from referral links; your money is not reduced. This is side income, not a salary replacement.",
+ newH:"New today — PollPe",newSub:"A free survey app, live in India and globally. Pocket money only — read the honest catch before joining.",airH:"Airdrops & claims — eligible users only",airSub:"New joiners get nothing from these. If you were not already eligible, do not join, deposit or pay anything for them.",newsH:"Earning & airdrop news",newsSub:"Listings, deadlines and expired quests — clearly marked, so nobody joins something that is already over.",faqH:"Common questions",msgOwner:"Message @noxvaita",bannerOwnerSub:"Questions about any option, or a link that looks fake? Message the owner before you join or pay anything.",st_new:"New · Live",rg_indiaGlobal:"India + Global",cal1What:"PollPe (new) + Pawns.app pinned",cal3Date:"14 Dec",cal3What:"SproutGigs"
 },
 bn:{
- stripDate:"১১ ডিসেম্বর ২০২৬",stripUpdate:"আপডেট",stripGlobal:"সারা বিশ্বের দর্শকদের জন্য — ভারত, বাংলাদেশ, ফিলিপাইন, যুক্তরাষ্ট্র, পাকিস্তান, নেপাল, রাশিয়া ও আরও",langLabel:"ভাষা:",
+ stripDate:"১২ ডিসেম্বর ২০২৬",stripUpdate:"আপডেট",stripGlobal:"সারা বিশ্বের দর্শকদের জন্য — ভারত, বাংলাদেশ, ফিলিপাইন, যুক্তরাষ্ট্র, পাকিস্তান, নেপাল, রাশিয়া ও আরও",langLabel:"ভাষা:",
  heroTag:"টেলিগ্রাম চ্যানেলের বাছাই করা আয়ের অপশন, এক জায়গায়",
  heroH1a:"প্রতিদিনের আয়,",heroH1b:"ঝামেলা ছাড়াই।",
  heroSub:"প্রতিটি অপশনে পরিষ্কার লেখা আছে — কাজ কী, কত পাবেন, আর টাকা তুলবেন কীভাবে। বড় বড় মিথ্যা প্রতিশ্রুতি নয়, যা সত্যি তাই।",
  ctaToday:"আজকের অফার দেখুন ↓",ctaJoin:"টেলিগ্রাম চ্যানেলে যোগ দিন",ctaOwner:"মালিক: @noxvaita",
  statSubs:"চ্যানেল সাবস্ক্রাইবার",statMin:"আজকের অফারের সর্বনিম্ন উত্তোলন",statFree:"শুরু করার খরচ",
- todayH:"আজকের অফার — ১১ ডিসেম্বর",
+ todayH:"বিশেষ অফার — ১২ ডিসেম্বর",
  todaySub:"প্রথমে এটাই চেষ্টা করুন। টাকা কম, কিন্তু প্রথম উত্তোলন তাড়াতাড়ি আসবে — বিশ্বাস সেখান থেকেই তৈরি হয়।",
- st_today:"আজকের পোস্ট",rg_global:"গ্লোবাল",free:"ফ্রি",
+ st_today:"বিশেষ / পিন করা",rg_global:"গ্লোবাল",free:"ফ্রি",
  pawnsLine:"কিছু না করেও আয় করুন — সার্ভেও আছে।",
  whatWork:"কাজ কী?",howMuch:"কত পাবেন?",howWithdraw:"টাকা তুলবেন কীভাবে?",
  pawnsWork:"অ্যাপটি ফোন / কম্পিউটারে ব্যাকগ্রাউন্ডে চলে এবং আপনার অব্যবহৃত ইন্টারনেট শেয়ার করে। সার্ভে পূরণ ও গেম খেলার অপশনও আছে — যেটা পছন্দ সেটাই করুন। VPN / প্রক্সি ব্যবহার করবেন না, এক বাড়িতে এক ডিভাইসের নিয়ম।",
@@ -424,12 +590,12 @@ bn:{
  f_all:"সব",f_global:"গ্লোবাল",f_india:"ভারতে চলবে",f_bd:"বাংলাদেশে চলবে",f_ph:"ফিলিপাইনে চলবে",f_us:"যুক্তরাষ্ট্রে চলবে",f_pk:"পাকিস্তানে চলবে",f_np:"নেপালে চলবে",f_ru:"রাশিয়ায় চলবে",f_free:"ফ্রিতে শুরু",f_game:"গেম",f_referral:"রেফারেল",
  empty:"এই ফিল্টারে এখনো কোনো অপশন নেই। অন্য ফিল্টার চেষ্টা করুন — চ্যানেলে নতুন অপশন আসতেই থাকে।",
  readDetail:"পুরো বিবরণ পড়ুন",freeStart:"ফ্রিতে শুরু",game:"গেম",referral:"রেফারেল",
- st_series:"সিরিজ ১২ ডিসেম্বর পর্যন্ত",st_season:"সিজন ২০ ডিসেম্বর পর্যন্ত",st_claim:"শুধু ক্লেইম",st_tomorrow:"আগামীকাল ১২ ডিসেম্বরের পোস্ট",
- st_dec13:"১৩ ডিসেম্বরের পোস্ট",st_referral:"রেফারেল অপশন",st_skill:"দক্ষতা লাগবে",
+ st_series:"আজই শেষ, ১২ ডিসেম্বর",st_season:"সিজন ২৭ ডিসেম্বর পর্যন্ত",st_claim:"শুধু ক্লেইম",st_tomorrow:"আগামীকাল ১৩ ডিসেম্বরের পোস্ট",
+ st_dec13:"১৪ ডিসেম্বরের পোস্ট",st_referral:"রেফারেল অপশন",st_skill:"দক্ষতা লাগবে",
  rg_india:"শুধু ভারত",rg_eligible:"শুধু যোগ্য ব্যবহারকারী",rg_indiaBd:"ভারত — বাংলাদেশ নিশ্চিত নয়",
  calH:"আগামী ৩ দিনের পরিকল্পনা",calSub:"প্রতিদিন একটি পোস্ট। আজ যা মিস হবে, কালকের পোস্টের আগেই এখানে পাবেন।",
- cal1Date:"১১ ডিসেম্বর — আজ",cal1:"ব্যাকগ্রাউন্ডে ইন্টারনেট শেয়ার + সার্ভে। $5-এ প্রথম উত্তোলন।",
- cal2Date:"১২ ডিসেম্বর — আগামীকাল",cal2What:"GPay রেফারেল",cal2:"ভারতের জন্য। বন্ধুকে আমন্ত্রণ জানান, দুজনেই লাভবান — বিবরণ কালকের পোস্টে।",
+ cal1Date:"১২ ডিসেম্বর — আজ",cal1:"নতুন: PollPe সার্ভে (ভারত + গ্লোবাল, সর্বনিম্ন ₹50 / $5)। Pawns.app বিশেষ অফার হিসেবেই থাকছে — $5-এ প্রথম উত্তোলন।",
+ cal2Date:"১৩ ডিসেম্বর — আগামীকাল",cal2What:"GPay রেফারেল",cal2:"ভারতের জন্য। বন্ধুকে আমন্ত্রণ জানান, দুজনেই লাভবান — বিবরণ কালকের পোস্টে।",
  cal3:"ছোট ছোট অনলাইন টাস্ক। কাজ কী হবে আর টাকা কীভাবে তুলবেন, পোস্টে পরিষ্কার লেখা থাকবে।",
  trustH:"টাকা কীভাবে তুলবেন — আর স্ক্যাম থেকে বাঁচবেন কীভাবে",
  trustSub:"কোথাও যোগ দেওয়ার আগে দুটি তালিকাই পড়ুন। ২ মিনিট লাগবে, টাকা বাঁচবে।",
@@ -445,19 +611,20 @@ bn:{
  sc4t:"“প্রতিদিন নিশ্চিত বড় টাকা”র প্রতিশ্রুতি",sc4:"যে নিশ্চিত বড় টাকার কথা বলে, সেই সবচেয়ে বড় মিথ্যা বলছে।",
  channelRule:"<b>চ্যানেলের নিয়ম:</b> এখানে কোনোটা শুরু করতে ডিপোজিট লাগে না। যেখানে সবাই টাকা পায় না (যেমন গেম টুর্নামেন্ট), সেখানে পরিষ্কার লেখা আছে। উত্তোলনের প্রমাণ চ্যানেলে এলেই এখানে আসবে — ভুয়া স্ক্রিনশট কখনো নয়।",
  foot1:"৮,০০০+ সাবস্ক্রাইবার — ভারত, বাংলাদেশ, ফিলিপাইন, যুক্তরাষ্ট্র, পাকিস্তান, নেপাল, রাশিয়া ও সারা বিশ্বে।",footChannel:"চ্যানেল:",
- foot2:"সর্বশেষ আপডেট: ১১ ডিসেম্বর ২০২৬। কোম্পানি যেকোনো সময় রেট ও নিয়ম বদলাতে পারে — যোগ দেওয়ার আগে অ্যাপ / সাইটে নিজে একবার দেখে নিন।",
- foot3:"রেফারেল লিংক থেকে চ্যানেল কমিশন পেতে পারে; আপনার টাকা কমে না। এটা পাশের আয়, বেতনের বিকল্প নয়।"
+ foot2:"সর্বশেষ আপডেট: ১২ ডিসেম্বর ২০২৬। কোম্পানি যেকোনো সময় রেট ও নিয়ম বদলাতে পারে — যোগ দেওয়ার আগে অ্যাপ / সাইটে নিজে একবার দেখে নিন।",
+ foot3:"রেফারেল লিংক থেকে চ্যানেল কমিশন পেতে পারে; আপনার টাকা কমে না। এটা পাশের আয়, বেতনের বিকল্প নয়।",
+ newH:"আজ নতুন — PollPe",newSub:"ফ্রি সার্ভে অ্যাপ, ভারত ও সারা বিশ্বে চালু। শুধু পকেট মানি — যোগ দেওয়ার আগে সত্যি কথাটা পড়ুন।",airH:"এয়ারড্রপ ও ক্লেইম — শুধু যোগ্য ব্যবহারকারীদের জন্য",airSub:"নতুনরা এগুলো থেকে কিছুই পাবেন না। আগে থেকে যোগ্য না হলে এগুলোর জন্য যোগ দেবেন না, ডিপোজিট বা পেমেন্ট করবেন না।",newsH:"আয় ও এয়ারড্রপের খবর",newsSub:"লিস্টিং, সময়সীমা আর মেয়াদোত্তীর্ণ কোয়েস্ট — পরিষ্কার চিহ্নিত, যাতে কেউ শেষ হয়ে যাওয়া কিছুতে যোগ না দেয়।",faqH:"সাধারণ প্রশ্ন",msgOwner:"@noxvaita-কে মেসেজ করুন",bannerOwnerSub:"কোনো অপশন নিয়ে প্রশ্ন, বা কোনো লিংক ভুয়া মনে হচ্ছে? যোগ দেওয়ার বা টাকা দেওয়ার আগে মালিককে মেসেজ করুন।",st_new:"নতুন · চালু",rg_indiaGlobal:"ভারত + গ্লোবাল",cal1What:"PollPe (নতুন) + Pawns.app পিন করা",cal3Date:"১৪ ডিসেম্বর",cal3What:"SproutGigs"
 },
 hi:{
- stripDate:"11 दिसंबर 2026",stripUpdate:"अपडेट",stripGlobal:"पूरी दुनिया के दर्शकों के लिए — भारत, बांग्लादेश, फ़िलीपींस, अमेरिका, पाकिस्तान, नेपाल, रूस और भी",langLabel:"भाषा:",
+ stripDate:"12 दिसंबर 2026",stripUpdate:"अपडेट",stripGlobal:"पूरी दुनिया के दर्शकों के लिए — भारत, बांग्लादेश, फ़िलीपींस, अमेरिका, पाकिस्तान, नेपाल, रूस और भी",langLabel:"भाषा:",
  heroTag:"टेलीग्राम चैनल के चुने हुए कमाई के विकल्प, एक जगह",
  heroH1a:"रोज़ की कमाई,",heroH1b:"बिना झंझट।",
  heroSub:"हर विकल्प में साफ़ लिखा है — काम क्या है, कितना मिलेगा, और पैसा कैसे निकलेगा। बड़े-बड़े झूठे वादे नहीं, जो सच है वही।",
  ctaToday:"आज का ऑफर देखें ↓",ctaJoin:"टेलीग्राम चैनल से जुड़ें",ctaOwner:"मालिक: @noxvaita",
  statSubs:"चैनल सब्सक्राइबर",statMin:"आज के ऑफर का न्यूनतम विड्रॉअल",statFree:"शुरू करने का खर्च",
- todayH:"आज का ऑफर — 11 दिसंबर",
+ todayH:"ख़ास ऑफर — 12 दिसंबर",
  todaySub:"पहले यही आज़माएँ। पैसा छोटा है, लेकिन पहला विड्रॉअल जल्दी दिखेगा — भरोसा वहीं से बनता है।",
- st_today:"आज की पोस्ट",rg_global:"ग्लोबल",free:"फ्री",
+ st_today:"ख़ास / पिन किया हुआ",rg_global:"ग्लोबल",free:"फ्री",
  pawnsLine:"कुछ मत करो, फिर भी कमाओ — सर्वे भी है।",
  whatWork:"काम क्या है?",howMuch:"कितना मिलेगा?",howWithdraw:"विड्रॉअल कैसे?",
  pawnsWork:"ऐप फोन / कंप्यूटर पर बैकग्राउंड में चलता है और आपका बिना इस्तेमाल का इंटरनेट शेयर होता है। सर्वे भरना और गेम आज़माना भी है — जो पसंद आए वही करें। VPN / प्रॉक्सी न इस्तेमाल करें, एक घर पर एक डिवाइस का नियम है।",
@@ -474,12 +641,12 @@ hi:{
  f_all:"सब",f_global:"ग्लोबल",f_india:"भारत में चलेगा",f_bd:"बांग्लादेश में चलेगा",f_ph:"फ़िलीपींस में चलेगा",f_us:"अमेरिका में चलेगा",f_pk:"पाकिस्तान में चलेगा",f_np:"नेपाल में चलेगा",f_ru:"रूस में चलेगा",f_free:"फ्री शुरू",f_game:"गेम",f_referral:"रेफ़रल",
  empty:"इस फ़िल्टर में अभी कोई विकल्प नहीं है। दूसरा फ़िल्टर आज़माएँ — नए विकल्प चैनल पर आते रहते हैं।",
  readDetail:"पूरी जानकारी पढ़ें",freeStart:"फ्री शुरू",game:"गेम",referral:"रेफ़रल",
- st_series:"सीरीज़ 12 दिसंबर तक",st_season:"सीज़न 20 दिसंबर तक",st_claim:"सिर्फ़ क्लेम",st_tomorrow:"कल 12 दिसंबर की पोस्ट",
- st_dec13:"13 दिसंबर की पोस्ट",st_referral:"रेफ़रल विकल्प",st_skill:"स्किल वाला",
+ st_series:"आज ही ख़त्म, 12 दिसंबर",st_season:"सीज़न 27 दिसंबर तक",st_claim:"सिर्फ़ क्लेम",st_tomorrow:"कल 13 दिसंबर की पोस्ट",
+ st_dec13:"14 दिसंबर की पोस्ट",st_referral:"रेफ़रल विकल्प",st_skill:"स्किल वाला",
  rg_india:"सिर्फ़ भारत",rg_eligible:"सिर्फ़ योग्य यूज़र",rg_indiaBd:"भारत — बांग्लादेश तय नहीं",
  calH:"अगले 3 दिन का प्लान",calSub:"रोज़ एक पोस्ट। जो आज छूट जाए, वो कल की पोस्ट से पहले यहीं मिलेगा।",
- cal1Date:"11 दिसंबर — आज",cal1:"बैकग्राउंड में इंटरनेट शेयर + सर्वे। $5 पर पहला विड्रॉअल।",
- cal2Date:"12 दिसंबर — कल",cal2What:"GPay रेफ़रल",cal2:"भारत के लिए। दोस्त को बुलाएँ, दोनों को फ़ायदा — जानकारी कल की पोस्ट में।",
+ cal1Date:"12 दिसंबर — आज",cal1:"नया: PollPe सर्वे (भारत + ग्लोबल, न्यूनतम ₹50 / $5)। Pawns.app ख़ास ऑफर बना रहेगा — $5 पर पहला विड्रॉअल।",
+ cal2Date:"13 दिसंबर — कल",cal2What:"GPay रेफ़रल",cal2:"भारत के लिए। दोस्त को बुलाएँ, दोनों को फ़ायदा — जानकारी कल की पोस्ट में।",
  cal3:"छोटे-छोटे ऑनलाइन टास्क। काम क्या होगा और पैसा कैसे निकलेगा, पोस्ट में साफ़ लिखा होगा।",
  trustH:"पैसा कैसे निकलेगा — और स्कैम से कैसे बचें",
  trustSub:"जुड़ने से पहले ये दोनों सूची पढ़ लें। 2 मिनट लगेगा, पैसा बचेगा।",
@@ -495,19 +662,20 @@ hi:{
  sc4t:"“रोज़ पक्का बड़ा पैसा” वाला वादा",sc4:"जो पक्का बड़ा पैसा बोले, वही सबसे बड़ा झूठ बोल रहा है।",
  channelRule:"<b>चैनल का नियम:</b> यहाँ किसी को शुरू करने के लिए डिपॉज़िट नहीं लगता। जहाँ पैसा सबको नहीं मिलता (जैसे गेम टूर्नामेंट), वहाँ साफ़ लिखा है। विड्रॉअल का सबूत जब चैनल पर आएगा, तभी यहाँ लगेगा — फ़ेक स्क्रीनशॉट कभी नहीं।",
  foot1:"8,000+ सब्सक्राइबर — भारत, बांग्लादेश, फ़िलीपींस, अमेरिका, पाकिस्तान, नेपाल, रूस और पूरी दुनिया में।",footChannel:"चैनल:",
- foot2:"आख़िरी अपडेट: 11 दिसंबर 2026। रेट और नियम कंपनी कभी भी बदल सकती है — जुड़ने से पहले ऐप / साइट पर एक बार खुद देख लें।",
- foot3:"रेफ़रल लिंक से चैनल को कमीशन मिल सकता है, आपका पैसा कम नहीं होता। ये साइड इनकम है, सैलरी का विकल्प नहीं।"
+ foot2:"आख़िरी अपडेट: 12 दिसंबर 2026। रेट और नियम कंपनी कभी भी बदल सकती है — जुड़ने से पहले ऐप / साइट पर एक बार खुद देख लें।",
+ foot3:"रेफ़रल लिंक से चैनल को कमीशन मिल सकता है, आपका पैसा कम नहीं होता। ये साइड इनकम है, सैलरी का विकल्प नहीं।",
+ newH:"आज नया — PollPe",newSub:"फ्री सर्वे ऐप, भारत और पूरी दुनिया में लाइव। सिर्फ़ पॉकेट मनी — जुड़ने से पहले सच वाली बात पढ़ें।",airH:"एयरड्रॉप और क्लेम — सिर्फ़ योग्य यूज़र्स के लिए",airSub:"नए जुड़ने वालों को इनसे कुछ नहीं मिलेगा। अगर आप पहले से योग्य नहीं थे, तो इनके लिए न जुड़ें, न डिपॉज़िट करें, न पैसा दें।",newsH:"कमाई और एयरड्रॉप की ख़बरें",newsSub:"लिस्टिंग, समय-सीमा और ख़त्म हो चुके क्वेस्ट — साफ़ निशान के साथ, ताकि कोई ख़त्म हो चुकी चीज़ में न जुड़े।",faqH:"आम सवाल",msgOwner:"@noxvaita को मैसेज करें",bannerOwnerSub:"किसी विकल्प पर सवाल है, या कोई लिंक फ़ेक लग रहा है? जुड़ने या पैसा देने से पहले मालिक को मैसेज करें।",st_new:"नया · लाइव",rg_indiaGlobal:"भारत + ग्लोबल",cal1What:"PollPe (नया) + Pawns.app पिन किया हुआ",cal3Date:"14 दिसंबर",cal3What:"SproutGigs"
 },
 fil:{
- stripDate:"11 Disyembre 2026",stripUpdate:"update",stripGlobal:"Para sa global na audience — India, Bangladesh, Philippines, USA, Pakistan, Nepal, Russia at iba pa",langLabel:"Wika:",
+ stripDate:"12 Disyembre 2026",stripUpdate:"update",stripGlobal:"Para sa global na audience — India, Bangladesh, Philippines, USA, Pakistan, Nepal, Russia at iba pa",langLabel:"Wika:",
  heroTag:"Piniling earning options mula sa Telegram channel, sa iisang lugar",
  heroH1a:"Araw-araw na kita,",heroH1b:"walang abala.",
  heroSub:"Malinaw na nakasulat sa bawat option ang trabaho, magkano ang kikitain, at paano lalabas ang pera. Walang malalaking pekeng pangako — kung ano ang totoo, iyon lang.",
  ctaToday:"Tingnan ang offer ngayon ↓",ctaJoin:"Sumali sa Telegram channel",ctaOwner:"May-ari: @noxvaita",
  statSubs:"channel subscribers",statMin:"min. withdrawal ng offer ngayon",statFree:"gastos para magsimula",
- todayH:"Offer ngayon — 11 Disyembre",
+ todayH:"Featured offer — 12 Disyembre",
  todaySub:"Ito muna ang subukan mo. Maliit ang pera, pero mabilis ang unang withdrawal — doon nagsisimula ang tiwala.",
- st_today:"Post ngayon",rg_global:"Global",free:"Libre",
+ st_today:"Featured / naka-pin",rg_global:"Global",free:"Libre",
  pawnsLine:"Walang gawin, kumita pa rin — may surveys din.",
  whatWork:"Ano ang trabaho?",howMuch:"Magkano ang kikitain?",howWithdraw:"Paano mag-withdraw?",
  pawnsWork:"Tumatakbo ang app sa background ng phone / computer mo at ibinabahagi ang hindi mo nagagamit na internet. May surveys at games din — piliin mo ang gusto mo. Huwag gumamit ng VPN / proxy, at isang device bawat bahay ang patakaran.",
@@ -524,12 +692,12 @@ fil:{
  f_all:"Lahat",f_global:"Global",f_india:"Gumagana sa India",f_bd:"Gumagana sa Bangladesh",f_ph:"Gumagana sa Philippines",f_us:"Gumagana sa USA",f_pk:"Gumagana sa Pakistan",f_np:"Gumagana sa Nepal",f_ru:"Gumagana sa Russia",f_free:"Libreng simulan",f_game:"Games",f_referral:"Referral",
  empty:"Wala pang option sa filter na ito. Subukan ang ibang filter — patuloy na may bagong options sa channel.",
  readDetail:"Basahin ang buong detalye",freeStart:"Libreng simulan",game:"Game",referral:"Referral",
- st_series:"Series hanggang 12 Dis",st_season:"Season hanggang 20 Dis",st_claim:"Claim lang",st_tomorrow:"Post bukas, 12 Dis",
- st_dec13:"Post sa 13 Dis",st_referral:"Referral pick",st_skill:"Kailangan ng skill",
+ st_series:"Nagtatapos ngayon, 12 Dis",st_season:"Season hanggang 27 Dis",st_claim:"Claim lang",st_tomorrow:"Post bukas, 13 Dis",
+ st_dec13:"Post sa 14 Dis",st_referral:"Referral pick",st_skill:"Kailangan ng skill",
  rg_india:"India lang",rg_eligible:"Eligible users lang",rg_indiaBd:"India — hindi pa kumpirmado ang Bangladesh",
  calH:"Plano sa susunod na 3 araw",calSub:"Isang post bawat araw. Ang ma-miss mo ngayon ay nandito bago ang post bukas.",
- cal1Date:"11 Dis — Ngayon",cal1:"Mag-share ng internet sa background + surveys. Unang withdrawal sa $5.",
- cal2Date:"12 Dis — Bukas",cal2What:"GPay referral",cal2:"Para sa India. Mag-imbita ng kaibigan at pareho kayong makikinabang — detalye sa post bukas.",
+ cal1Date:"12 Dis — Ngayon",cal1:"Bago: PollPe surveys (India + Global, min. ₹50 / $5). Featured pa rin ang Pawns.app — unang withdrawal sa $5.",
+ cal2Date:"13 Dis — Bukas",cal2What:"GPay referral",cal2:"Para sa India. Mag-imbita ng kaibigan at pareho kayong makikinabang — detalye sa post bukas.",
  cal3:"Maliliit na online tasks. Malinaw na isusulat sa post ang trabaho at kung paano lalabas ang pera.",
  trustH:"Paano lalabas ang pera — at paano iwasan ang scams",
  trustSub:"Basahin ang dalawang listahan bago sumali kahit saan. 2 minuto lang, makakatipid ka ng pera.",
@@ -545,19 +713,20 @@ fil:{
  sc4t:"Mga pangakong “garantisadong malaking pera araw-araw”",sc4:"Ang nangangako ng garantisadong malaking pera ang nagsasabi ng pinakamalaking kasinungalingan.",
  channelRule:"<b>Patakaran ng channel:</b> Walang dito ang nangangailangan ng deposit para magsimula. Kung hindi lahat ay mababayaran (tulad ng game tournaments), malinaw itong nakasulat. Lalabas lang dito ang withdrawal proof kapag nasa channel na ito — hindi kailanman pekeng screenshot.",
  foot1:"8,000+ subscribers — India, Bangladesh, Philippines, USA, Pakistan, Nepal, Russia at sa buong mundo.",footChannel:"Channel:",
- foot2:"Huling update: 11 Disyembre 2026. Maaaring baguhin ng mga kumpanya ang rates at patakaran anumang oras — tingnan muna mismo sa app / site bago sumali.",
- foot3:"Maaaring kumita ng commission ang channel mula sa referral links; hindi mababawasan ang pera mo. Side income ito, hindi kapalit ng sahod."
+ foot2:"Huling update: 12 Disyembre 2026. Maaaring baguhin ng mga kumpanya ang rates at patakaran anumang oras — tingnan muna mismo sa app / site bago sumali.",
+ foot3:"Maaaring kumita ng commission ang channel mula sa referral links; hindi mababawasan ang pera mo. Side income ito, hindi kapalit ng sahod.",
+ newH:"Bago ngayon — PollPe",newSub:"Libreng survey app, live sa India at sa buong mundo. Pocket money lang — basahin ang totoong catch bago sumali.",airH:"Airdrops at claims — eligible users lang",airSub:"Walang makukuha ang bagong sali dito. Kung hindi ka pa eligible dati, huwag sumali, mag-deposit o magbayad para dito.",newsH:"Balita sa kita at airdrop",newsSub:"Listings, deadlines at expired na quests — malinaw na minarkahan, para walang sumali sa tapos na.",faqH:"Mga karaniwang tanong",msgOwner:"I-message si @noxvaita",bannerOwnerSub:"May tanong tungkol sa option, o mukhang peke ang link? I-message muna ang may-ari bago sumali o magbayad.",st_new:"Bago · Live",rg_indiaGlobal:"India + Global",cal1What:"PollPe (bago) + Pawns.app naka-pin",cal3Date:"14 Dis",cal3What:"SproutGigs"
 },
 id:{
- stripDate:"11 Desember 2026",stripUpdate:"pembaruan",stripGlobal:"Untuk audiens global — India, Bangladesh, Filipina, AS, Pakistan, Nepal, Rusia & lainnya",langLabel:"Bahasa:",
+ stripDate:"12 Desember 2026",stripUpdate:"pembaruan",stripGlobal:"Untuk audiens global — India, Bangladesh, Filipina, AS, Pakistan, Nepal, Rusia & lainnya",langLabel:"Bahasa:",
  heroTag:"Pilihan penghasilan pilihan dari channel Telegram, di satu tempat",
  heroH1a:"Penghasilan harian,",heroH1b:"tanpa ribet.",
  heroSub:"Setiap pilihan menjelaskan dengan jelas pekerjaannya, berapa yang bisa kamu hasilkan, dan bagaimana uangnya keluar. Tanpa janji palsu yang besar — hanya yang benar.",
  ctaToday:"Lihat penawaran hari ini ↓",ctaJoin:"Gabung channel Telegram",ctaOwner:"Pemilik: @noxvaita",
  statSubs:"subscriber channel",statMin:"penarikan minimum penawaran hari ini",statFree:"biaya untuk mulai",
- todayH:"Penawaran hari ini — 11 Desember",
+ todayH:"Penawaran unggulan — 12 Desember",
  todaySub:"Coba yang ini dulu. Uangnya kecil, tapi penarikan pertama cepat datang — dari situlah kepercayaan dimulai.",
- st_today:"Postingan hari ini",rg_global:"Global",free:"Gratis",
+ st_today:"Unggulan / disematkan",rg_global:"Global",free:"Gratis",
  pawnsLine:"Tidak melakukan apa-apa, tetap menghasilkan — survei juga ada.",
  whatWork:"Apa pekerjaannya?",howMuch:"Berapa penghasilannya?",howWithdraw:"Bagaimana cara menarik?",
  pawnsWork:"Aplikasi berjalan di latar belakang ponsel / komputer kamu dan membagikan internet yang tidak terpakai. Ada juga survei dan game untuk dicoba — pilih yang kamu suka. Jangan pakai VPN / proxy, dan aturannya satu perangkat per rumah.",
@@ -574,12 +743,12 @@ id:{
  f_all:"Semua",f_global:"Global",f_india:"Berlaku di India",f_bd:"Berlaku di Bangladesh",f_ph:"Berlaku di Filipina",f_us:"Berlaku di AS",f_pk:"Berlaku di Pakistan",f_np:"Berlaku di Nepal",f_ru:"Berlaku di Rusia",f_free:"Gratis untuk mulai",f_game:"Game",f_referral:"Referral",
  empty:"Belum ada pilihan di filter ini. Coba filter lain — pilihan baru terus datang di channel.",
  readDetail:"Baca detail lengkap",freeStart:"Gratis untuk mulai",game:"Game",referral:"Referral",
- st_series:"Seri sampai 12 Des",st_season:"Musim sampai 20 Des",st_claim:"Hanya klaim",st_tomorrow:"Postingan besok, 12 Des",
- st_dec13:"Postingan 13 Des",st_referral:"Pilihan referral",st_skill:"Butuh keahlian",
+ st_series:"Berakhir hari ini, 12 Des",st_season:"Musim sampai 27 Des",st_claim:"Hanya klaim",st_tomorrow:"Postingan besok, 13 Des",
+ st_dec13:"Postingan 14 Des",st_referral:"Pilihan referral",st_skill:"Butuh keahlian",
  rg_india:"Hanya India",rg_eligible:"Hanya pengguna yang memenuhi syarat",rg_indiaBd:"India — Bangladesh belum terkonfirmasi",
  calH:"Rencana 3 hari ke depan",calSub:"Satu postingan sehari. Apa pun yang kamu lewatkan hari ini akan ada di sini sebelum postingan besok.",
- cal1Date:"11 Des — Hari ini",cal1:"Bagikan internet di latar belakang + survei. Penarikan pertama di $5.",
- cal2Date:"12 Des — Besok",cal2What:"Referral GPay",cal2:"Untuk India. Undang teman dan kalian berdua diuntungkan — detail di postingan besok.",
+ cal1Date:"12 Des — Hari ini",cal1:"Baru: survei PollPe (India + Global, min. ₹50 / $5). Pawns.app tetap unggulan — penarikan pertama di $5.",
+ cal2Date:"13 Des — Besok",cal2What:"Referral GPay",cal2:"Untuk India. Undang teman dan kalian berdua diuntungkan — detail di postingan besok.",
  cal3:"Tugas online kecil. Pekerjaan dan cara uang keluar akan ditulis jelas di postingan.",
  trustH:"Bagaimana uang keluar — dan cara menghindari penipuan",
  trustSub:"Baca kedua daftar sebelum bergabung di mana pun. Hanya 2 menit dan menghemat uangmu.",
@@ -595,19 +764,20 @@ id:{
  sc4t:"Janji “uang besar terjamin setiap hari”",sc4:"Siapa pun yang menjanjikan uang besar terjamin sedang berbohong paling besar.",
  channelRule:"<b>Aturan channel:</b> Tidak ada di sini yang butuh deposit untuk mulai. Jika tidak semua orang dibayar (seperti turnamen game), itu ditulis dengan jelas. Bukti penarikan hanya muncul di sini setelah ada di channel — tidak pernah tangkapan layar palsu.",
  foot1:"8.000+ subscriber — India, Bangladesh, Filipina, AS, Pakistan, Nepal, Rusia & seluruh dunia.",footChannel:"Channel:",
- foot2:"Terakhir diperbarui: 11 Desember 2026. Perusahaan dapat mengubah tarif dan aturan kapan saja — periksa sendiri di aplikasi / situs sebelum bergabung.",
- foot3:"Channel mungkin mendapat komisi dari link referral; uangmu tidak berkurang. Ini penghasilan sampingan, bukan pengganti gaji."
+ foot2:"Terakhir diperbarui: 12 Desember 2026. Perusahaan dapat mengubah tarif dan aturan kapan saja — periksa sendiri di aplikasi / situs sebelum bergabung.",
+ foot3:"Channel mungkin mendapat komisi dari link referral; uangmu tidak berkurang. Ini penghasilan sampingan, bukan pengganti gaji.",
+ newH:"Baru hari ini — PollPe",newSub:"Aplikasi survei gratis, live di India dan global. Hanya uang saku — baca catatan jujurnya sebelum bergabung.",airH:"Airdrop & klaim — hanya pengguna yang memenuhi syarat",airSub:"Pengguna baru tidak mendapat apa-apa dari ini. Jika kamu belum memenuhi syarat sebelumnya, jangan bergabung, deposit, atau membayar untuk ini.",newsH:"Berita penghasilan & airdrop",newsSub:"Listing, batas waktu, dan quest yang sudah berakhir — ditandai dengan jelas, agar tidak ada yang bergabung ke yang sudah selesai.",faqH:"Pertanyaan umum",msgOwner:"Pesan @noxvaita",bannerOwnerSub:"Ada pertanyaan tentang pilihan apa pun, atau link yang terlihat palsu? Pesan pemiliknya sebelum bergabung atau membayar apa pun.",st_new:"Baru · Live",rg_indiaGlobal:"India + Global",cal1What:"PollPe (baru) + Pawns.app disematkan",cal3Date:"14 Des",cal3What:"SproutGigs"
 },
 zh:{
- stripDate:"2026年12月11日",stripUpdate:"更新",stripGlobal:"面向全球用户 — 印度、孟加拉国、菲律宾、美国、巴基斯坦、尼泊尔、俄罗斯等",langLabel:"语言：",
+ stripDate:"2026年12月12日",stripUpdate:"更新",stripGlobal:"面向全球用户 — 印度、孟加拉国、菲律宾、美国、巴基斯坦、尼泊尔、俄罗斯等",langLabel:"语言：",
  heroTag:"Telegram 频道精选赚钱选项，汇总在一处",
  heroH1a:"每日赚钱，",heroH1b:"不麻烦。",
  heroSub:"每个选项都清楚写明工作是什么、能赚多少、钱怎么提现。没有夸张的虚假承诺 — 只说实话。",
  ctaToday:"查看今日优惠 ↓",ctaJoin:"加入 Telegram 频道",ctaOwner:"频道主：@noxvaita",
  statSubs:"频道订阅者",statMin:"今日优惠最低提现额",statFree:"开始所需费用",
- todayH:"今日优惠 — 12月11日",
+ todayH:"精选优惠 — 12月12日",
  todaySub:"先试这个。钱不多，但第一次提现很快 — 信任就是这样建立的。",
- st_today:"今日帖子",rg_global:"全球",free:"免费",
+ st_today:"精选 / 置顶",rg_global:"全球",free:"免费",
  pawnsLine:"什么都不做，也能赚钱 — 还有问卷调查。",
  whatWork:"工作是什么？",howMuch:"能赚多少？",howWithdraw:"怎么提现？",
  pawnsWork:"应用在你的手机 / 电脑后台运行，分享你未使用的网络。还可以做问卷、试玩游戏 — 选你喜欢的。不要用 VPN / 代理，一个家庭只能用一台设备。",
@@ -624,12 +794,12 @@ zh:{
  f_all:"全部",f_global:"全球",f_india:"印度可用",f_bd:"孟加拉国可用",f_ph:"菲律宾可用",f_us:"美国可用",f_pk:"巴基斯坦可用",f_np:"尼泊尔可用",f_ru:"俄罗斯可用",f_free:"免费开始",f_game:"游戏",f_referral:"推荐",
  empty:"此筛选下还没有选项。试试其他筛选 — 频道会不断有新选项。",
  readDetail:"查看完整详情",freeStart:"免费开始",game:"游戏",referral:"推荐",
- st_series:"系列赛至12月12日",st_season:"赛季至12月20日",st_claim:"仅限领取",st_tomorrow:"明日12月12日帖子",
- st_dec13:"12月13日帖子",st_referral:"推荐精选",st_skill:"需要技能",
+ st_series:"今天结束，12月12日",st_season:"赛季至12月27日",st_claim:"仅限领取",st_tomorrow:"明日12月13日帖子",
+ st_dec13:"12月14日帖子",st_referral:"推荐精选",st_skill:"需要技能",
  rg_india:"仅限印度",rg_eligible:"仅限符合资格的用户",rg_indiaBd:"印度 — 孟加拉国尚未确认",
  calH:"未来3天计划",calSub:"每天一篇帖子。今天错过的内容，在明天的帖子之前都能在这里找到。",
- cal1Date:"12月11日 — 今天",cal1:"后台分享网络 + 问卷。$5 即可首次提现。",
- cal2Date:"12月12日 — 明天",cal2What:"GPay 推荐",cal2:"面向印度。邀请朋友，双方都受益 — 详情见明天的帖子。",
+ cal1Date:"12月12日 — 今天",cal1:"新增：PollPe 问卷（印度 + 全球，最低 ₹50 / $5）。Pawns.app 仍为精选 — $5 即可首次提现。",
+ cal2Date:"12月13日 — 明天",cal2What:"GPay 推荐",cal2:"面向印度。邀请朋友，双方都受益 — 详情见明天的帖子。",
  cal3:"小型在线任务。工作是什么、钱怎么提现，帖子里会写清楚。",
  trustH:"钱怎么提现 — 以及如何防诈骗",
  trustSub:"加入任何项目之前，先读完这两个列表。只需2分钟，能保住你的钱。",
@@ -645,19 +815,20 @@ zh:{
  sc4t:"“每天保证赚大钱”的承诺",sc4:"谁承诺保证赚大钱，谁就在撒最大的谎。",
  channelRule:"<b>频道规则：</b>这里的任何项目都不需要存款才能开始。如果不是人人都能拿到钱（如游戏锦标赛），会明确写明。提现证明只有出现在频道上后才会出现在这里 — 绝不使用假截图。",
  foot1:"8,000+ 订阅者 — 印度、孟加拉国、菲律宾、美国、巴基斯坦、尼泊尔、俄罗斯及全球各地。",footChannel:"频道：",
- foot2:"最后更新：2026年12月11日。公司随时可能更改费率和规则 — 加入前请先在应用 / 网站上自行确认。",
- foot3:"频道可能从推荐链接获得佣金；你的钱不会减少。这是副业收入，不是工资的替代品。"
+ foot2:"最后更新：2026年12月12日。公司随时可能更改费率和规则 — 加入前请先在应用 / 网站上自行确认。",
+ foot3:"频道可能从推荐链接获得佣金；你的钱不会减少。这是副业收入，不是工资的替代品。",
+ newH:"今日新增 — PollPe",newSub:"免费问卷应用，已在印度和全球上线。只是零花钱 — 加入前先读真实注意事项。",airH:"空投与领取 — 仅限符合资格的用户",airSub:"新加入者从这些项目中什么都得不到。如果你之前不符合资格，不要为此加入、存款或付款。",newsH:"赚钱与空投新闻",newsSub:"上市、截止日期和已过期的任务 — 明确标注，以免有人加入已经结束的项目。",faqH:"常见问题",msgOwner:"给 @noxvaita 发消息",bannerOwnerSub:"对某个选项有疑问，或某个链接看起来像假的？加入或付款之前先给频道主发消息。",st_new:"新增 · 已上线",rg_indiaGlobal:"印度 + 全球",cal1What:"PollPe（新增）+ Pawns.app 置顶",cal3Date:"12月14日",cal3What:"SproutGigs"
 },
 ru:{
- stripDate:"11 декабря 2026",stripUpdate:"обновление",stripGlobal:"Для глобальной аудитории — Индия, Бангладеш, Филиппины, США, Пакистан, Непал, Россия и другие страны",langLabel:"Язык:",
+ stripDate:"12 декабря 2026",stripUpdate:"обновление",stripGlobal:"Для глобальной аудитории — Индия, Бангладеш, Филиппины, США, Пакистан, Непал, Россия и другие страны",langLabel:"Язык:",
  heroTag:"Отобранные варианты заработка из Telegram-канала, в одном месте",
  heroH1a:"Ежедневный заработок,",heroH1b:"без хлопот.",
  heroSub:"В каждом варианте чётко написано, в чём работа, сколько можно заработать и как вывести деньги. Никаких больших ложных обещаний — только правда.",
  ctaToday:"Смотреть предложение дня ↓",ctaJoin:"Вступить в Telegram-канал",ctaOwner:"Владелец: @noxvaita",
  statSubs:"подписчиков канала",statMin:"мин. вывод по предложению дня",statFree:"стоимость старта",
- todayH:"Предложение дня — 11 декабря",
+ todayH:"Главное предложение — 12 декабря",
  todaySub:"Попробуйте сначала это. Деньги небольшие, но первый вывод приходит быстро — с этого начинается доверие.",
- st_today:"Пост дня",rg_global:"Глобально",free:"Бесплатно",
+ st_today:"Главное / закреплено",rg_global:"Глобально",free:"Бесплатно",
  pawnsLine:"Ничего не делайте и всё равно зарабатывайте — опросы тоже есть.",
  whatWork:"В чём работа?",howMuch:"Сколько вы заработаете?",howWithdraw:"Как вывести?",
  pawnsWork:"Приложение работает в фоне на телефоне / компьютере и делится вашим неиспользуемым интернетом. Можно также проходить опросы и пробовать игры — выбирайте, что нравится. Не используйте VPN / прокси, правило — одно устройство на домохозяйство.",
@@ -674,12 +845,12 @@ ru:{
  f_all:"Все",f_global:"Глобально",f_india:"Работает в Индии",f_bd:"Работает в Бангладеш",f_ph:"Работает на Филиппинах",f_us:"Работает в США",f_pk:"Работает в Пакистане",f_np:"Работает в Непале",f_ru:"Работает в России",f_free:"Бесплатный старт",f_game:"Игры",f_referral:"Реферал",
  empty:"В этом фильтре пока нет вариантов. Попробуйте другой фильтр — на канале постоянно появляются новые варианты.",
  readDetail:"Читать подробности",freeStart:"Бесплатный старт",game:"Игра",referral:"Реферал",
- st_series:"Серия до 12 дек",st_season:"Сезон до 20 дек",st_claim:"Только получение",st_tomorrow:"Пост завтра, 12 дек",
- st_dec13:"Пост 13 дек",st_referral:"Реферальный выбор",st_skill:"Нужен навык",
+ st_series:"Заканчивается сегодня, 12 дек",st_season:"Сезон до 27 дек",st_claim:"Только получение",st_tomorrow:"Пост завтра, 13 дек",
+ st_dec13:"Пост 14 дек",st_referral:"Реферальный выбор",st_skill:"Нужен навык",
  rg_india:"Только Индия",rg_eligible:"Только подходящие пользователи",rg_indiaBd:"Индия — Бангладеш не подтверждён",
  calH:"План на ближайшие 3 дня",calSub:"Один пост в день. Всё, что вы пропустите сегодня, будет здесь перед завтрашним постом.",
- cal1Date:"11 дек — Сегодня",cal1:"Делитесь интернетом в фоне + опросы. Первый вывод при $5.",
- cal2Date:"12 дек — Завтра",cal2What:"Реферал GPay",cal2:"Для Индии. Пригласите друга, и вы оба получите выгоду — подробности в завтрашнем посте.",
+ cal1Date:"12 дек — Сегодня",cal1:"Новое: опросы PollPe (Индия + глобально, мин. ₹50 / $5). Pawns.app остаётся главным — первый вывод при $5.",
+ cal2Date:"13 дек — Завтра",cal2What:"Реферал GPay",cal2:"Для Индии. Пригласите друга, и вы оба получите выгоду — подробности в завтрашнем посте.",
  cal3:"Небольшие онлайн-задания. В чём работа и как вывести деньги, будет чётко написано в посте.",
  trustH:"Как выводятся деньги — и как избежать мошенников",
  trustSub:"Прочитайте оба списка перед вступлением куда-либо. Это займёт 2 минуты и сбережёт ваши деньги.",
@@ -695,19 +866,20 @@ ru:{
  sc4t:"Обещания «гарантированных больших денег каждый день»",sc4:"Кто обещает гарантированные большие деньги, тот лжёт больше всех.",
  channelRule:"<b>Правило канала:</b> здесь ни для чего не нужен депозит, чтобы начать. Где платят не всем (как в игровых турнирах), это чётко указано. Подтверждение вывода появится здесь только когда оно будет на канале — никогда не поддельный скриншот.",
  foot1:"8 000+ подписчиков — Индия, Бангладеш, Филиппины, США, Пакистан, Непал, Россия и весь мир.",footChannel:"Канал:",
- foot2:"Последнее обновление: 11 декабря 2026. Компании могут менять тарифы и правила в любое время — перед вступлением проверьте сами в приложении / на сайте.",
- foot3:"Канал может получать комиссию с реферальных ссылок; ваши деньги не уменьшаются. Это дополнительный доход, а не замена зарплате."
+ foot2:"Последнее обновление: 12 декабря 2026. Компании могут менять тарифы и правила в любое время — перед вступлением проверьте сами в приложении / на сайте.",
+ foot3:"Канал может получать комиссию с реферальных ссылок; ваши деньги не уменьшаются. Это дополнительный доход, а не замена зарплате.",
+ newH:"Новое сегодня — PollPe",newSub:"Бесплатное приложение опросов, работает в Индии и по всему миру. Только карманные деньги — прочитайте честный нюанс перед вступлением.",airH:"Аирдропы и получение — только подходящие пользователи",airSub:"Новые участники ничего от этого не получат. Если вы не были подходящим раньше, не вступайте, не вносите депозит и не платите за это.",newsH:"Новости заработка и аирдропов",newsSub:"Листинги, сроки и истёкшие квесты — чётко отмечены, чтобы никто не вступал в уже завершённое.",faqH:"Частые вопросы",msgOwner:"Написать @noxvaita",bannerOwnerSub:"Вопросы о каком-либо варианте или ссылка выглядит поддельной? Напишите владельцу, прежде чем вступать или что-либо платить.",st_new:"Новое · Работает",rg_indiaGlobal:"Индия + глобально",cal1What:"PollPe (новое) + Pawns.app закреплено",cal3Date:"14 дек",cal3What:"SproutGigs"
 },
 ur:{
- stripDate:"11 دسمبر 2026",stripUpdate:"اپڈیٹ",stripGlobal:"عالمی سامعین کے لیے — بھارت، بنگلہ دیش، فلپائن، امریکا، پاکستان، نیپال، روس اور مزید",langLabel:"زبان:",
+ stripDate:"12 دسمبر 2026",stripUpdate:"اپڈیٹ",stripGlobal:"عالمی سامعین کے لیے — بھارت، بنگلہ دیش، فلپائن، امریکا، پاکستان، نیپال، روس اور مزید",langLabel:"زبان:",
  heroTag:"ٹیلیگرام چینل کے منتخب کمائی کے آپشنز، ایک ہی جگہ",
  heroH1a:"روزانہ کی کمائی،",heroH1b:"بغیر جھنجھٹ۔",
  heroSub:"ہر آپشن میں صاف لکھا ہے کہ کام کیا ہے، کتنا کما سکتے ہیں، اور پیسے کیسے نکلیں گے۔ بڑے جھوٹے وعدے نہیں — صرف سچ۔",
  ctaToday:"آج کی آفر دیکھیں ↓",ctaJoin:"ٹیلیگرام چینل میں شامل ہوں",ctaOwner:"مالک: @noxvaita",
  statSubs:"چینل سبسکرائبرز",statMin:"آج کی آفر کی کم از کم نکاسی",statFree:"شروع کرنے کی لاگت",
- todayH:"آج کی آفر — 11 دسمبر",
+ todayH:"نمایاں آفر — 12 دسمبر",
  todaySub:"پہلے یہ آزمائیں۔ پیسے کم ہیں، لیکن پہلی نکاسی جلد آتی ہے — اعتماد وہیں سے بنتا ہے۔",
- st_today:"آج کی پوسٹ",rg_global:"عالمی",free:"مفت",
+ st_today:"نمایاں / پن شدہ",rg_global:"عالمی",free:"مفت",
  pawnsLine:"کچھ نہ کریں، پھر بھی کمائیں — سروے بھی شامل ہیں۔",
  whatWork:"کام کیا ہے؟",howMuch:"کتنا کمائیں گے؟",howWithdraw:"نکاسی کیسے ہوگی؟",
  pawnsWork:"ایپ آپ کے فون / کمپیوٹر پر پس منظر میں چلتی ہے اور آپ کا غیر استعمال شدہ انٹرنیٹ شیئر کرتی ہے۔ آپ سروے بھی کر سکتے ہیں اور گیمز بھی آزما سکتے ہیں — جو پسند آئے وہ چنیں۔ VPN / پراکسی استعمال نہ کریں، اور ایک گھر میں ایک ڈیوائس کا اصول ہے۔",
@@ -724,12 +896,12 @@ ur:{
  f_all:"سب",f_global:"عالمی",f_india:"بھارت میں چلتا ہے",f_bd:"بنگلہ دیش میں چلتا ہے",f_ph:"فلپائن میں چلتا ہے",f_us:"امریکا میں چلتا ہے",f_pk:"پاکستان میں چلتا ہے",f_np:"نیپال میں چلتا ہے",f_ru:"روس میں چلتا ہے",f_free:"مفت شروع کریں",f_game:"گیمز",f_referral:"ریفرل",
  empty:"اس فلٹر میں ابھی کوئی آپشن نہیں۔ دوسرا فلٹر آزمائیں — چینل پر نئے آپشنز آتے رہتے ہیں۔",
  readDetail:"مکمل تفصیل پڑھیں",freeStart:"مفت شروع کریں",game:"گیم",referral:"ریفرل",
- st_series:"سیریز 12 دسمبر تک",st_season:"سیزن 20 دسمبر تک",st_claim:"صرف کلیم",st_tomorrow:"کل، 12 دسمبر کی پوسٹ",
- st_dec13:"13 دسمبر کی پوسٹ",st_referral:"ریفرل انتخاب",st_skill:"مہارت درکار",
+ st_series:"آج ختم، 12 دسمبر",st_season:"سیزن 27 دسمبر تک",st_claim:"صرف کلیم",st_tomorrow:"کل، 13 دسمبر کی پوسٹ",
+ st_dec13:"14 دسمبر کی پوسٹ",st_referral:"ریفرل انتخاب",st_skill:"مہارت درکار",
  rg_india:"صرف بھارت",rg_eligible:"صرف اہل صارفین",rg_indiaBd:"بھارت — بنگلہ دیش کی تصدیق نہیں",
  calH:"اگلے 3 دن کا منصوبہ",calSub:"روزانہ ایک پوسٹ۔ جو آج چھوٹ جائے، وہ کل کی پوسٹ سے پہلے یہیں ملے گا۔",
- cal1Date:"11 دسمبر — آج",cal1:"پس منظر میں انٹرنیٹ شیئر کریں + سروے۔ $5 پر پہلی نکاسی۔",
- cal2Date:"12 دسمبر — کل",cal2What:"GPay ریفرل",cal2:"بھارت کے لیے۔ دوست کو دعوت دیں اور دونوں کو فائدہ ہو — تفصیل کل کی پوسٹ میں۔",
+ cal1Date:"12 دسمبر — آج",cal1:"نیا: PollPe سروے (بھارت + عالمی، کم از کم ₹50 / $5)۔ Pawns.app نمایاں رہے گا — $5 پر پہلی نکاسی۔",
+ cal2Date:"13 دسمبر — کل",cal2What:"GPay ریفرل",cal2:"بھارت کے لیے۔ دوست کو دعوت دیں اور دونوں کو فائدہ ہو — تفصیل کل کی پوسٹ میں۔",
  cal3:"چھوٹے آن لائن کام۔ کام کیا ہے اور پیسے کیسے نکلیں گے، پوسٹ میں صاف لکھا ہوگا۔",
  trustH:"پیسے کیسے نکلیں گے — اور اسکیم سے کیسے بچیں",
  trustSub:"کہیں بھی شامل ہونے سے پہلے دونوں فہرستیں پڑھیں۔ 2 منٹ لگیں گے اور آپ کے پیسے بچیں گے۔",
@@ -745,36 +917,25 @@ ur:{
  sc4t:"«روزانہ یقینی بڑے پیسے» کے وعدے",sc4:"جو یقینی بڑے پیسوں کا وعدہ کرے، وہ سب سے بڑا جھوٹ بول رہا ہے۔",
  channelRule:"<b>چینل کا اصول:</b> یہاں کسی بھی چیز کو شروع کرنے کے لیے ڈپازٹ نہیں چاہیے۔ جہاں سب کو ادائیگی نہیں ملتی (جیسے گیم ٹورنامنٹس)، وہاں صاف لکھا ہے۔ نکاسی کا ثبوت یہاں صرف تب آئے گا جب وہ چینل پر ہو — کبھی جعلی اسکرین شاٹ نہیں۔",
  foot1:"8,000+ سبسکرائبرز — بھارت، بنگلہ دیش، فلپائن، امریکا، پاکستان، نیپال، روس اور دنیا بھر میں۔",footChannel:"چینل:",
- foot2:"آخری اپڈیٹ: 11 دسمبر 2026۔ کمپنیاں کسی بھی وقت نرخ اور اصول بدل سکتی ہیں — شامل ہونے سے پہلے ایپ / سائٹ پر خود ایک بار دیکھ لیں۔",
- foot3:"چینل ریفرل لنکس سے کمیشن کما سکتا ہے؛ آپ کے پیسے کم نہیں ہوتے۔ یہ اضافی آمدنی ہے، تنخواہ کا متبادل نہیں۔"
+ foot2:"آخری اپڈیٹ: 12 دسمبر 2026۔ کمپنیاں کسی بھی وقت نرخ اور اصول بدل سکتی ہیں — شامل ہونے سے پہلے ایپ / سائٹ پر خود ایک بار دیکھ لیں۔",
+ foot3:"چینل ریفرل لنکس سے کمیشن کما سکتا ہے؛ آپ کے پیسے کم نہیں ہوتے۔ یہ اضافی آمدنی ہے، تنخواہ کا متبادل نہیں۔",
+ newH:"آج نیا — PollPe",newSub:"مفت سروے ایپ، بھارت اور دنیا بھر میں لائیو۔ صرف جیب خرچ — شامل ہونے سے پہلے سچی بات پڑھیں۔",airH:"ایئرڈراپس اور کلیمز — صرف اہل صارفین کے لیے",airSub:"نئے شامل ہونے والوں کو ان سے کچھ نہیں ملے گا۔ اگر آپ پہلے سے اہل نہیں تھے تو ان کے لیے شامل نہ ہوں، ڈپازٹ یا ادائیگی نہ کریں۔",newsH:"کمائی اور ایئرڈراپ کی خبریں",newsSub:"لسٹنگز، آخری تاریخیں اور ختم شدہ کویسٹس — صاف نشان زد، تاکہ کوئی ختم شدہ چیز میں شامل نہ ہو۔",faqH:"عام سوالات",msgOwner:"@noxvaita کو پیغام بھیجیں",bannerOwnerSub:"کسی آپشن کے بارے میں سوال ہے، یا کوئی لنک جعلی لگ رہا ہے؟ شامل ہونے یا ادائیگی کرنے سے پہلے مالک کو پیغام بھیجیں۔",st_new:"نیا · لائیو",rg_indiaGlobal:"بھارت + عالمی",cal1What:"PollPe (نیا) + Pawns.app پن شدہ",cal3Date:"14 دسمبر",cal3What:"SproutGigs"
 }
 };
 
 var OPTIONS = [
 {name:"Pawns.app",tags:["global","free","referral"],region:"rg_global",status:["st_today","pill-blue"],text:{
- en:{kaam:"The app shares your unused internet in the background. Surveys and games to try are included too.",earn:"~$0.20/GB · surveys $0.25–$2",min:"Min. withdrawal only $5",detail:"<b>Withdrawal:</b> PayPal / Bitcoin / gift card. PayPal fee ~4% (min $0.25), Bitcoin $2 flat. PayPal in 24–48 hours.<br><b>Referral bonus:</b> $1 on each of the first 3 payouts, max $3. No instant signup bonus.<br><b>Honest catch:</b> A few dollars a month. No VPN/proxy, one device per household. PayPal can't be received in Bangladesh."},
+ en:{kaam:"The app shares your unused internet in the background. Surveys and games to try are included too.",earn:"~$0.20/GB · surveys $0.25–$2",min:"Min. withdrawal only $5",detail:"<b>Withdrawal:</b> PayPal / Bitcoin / gift card. PayPal fee ~4% (min $0.25), Bitcoin $2 flat. PayPal in 24–48 hours.<br><b>Referral bonus:</b> $1 on each of the first 3 payouts, max $3. No instant signup bonus.<br><b>Honest catch:</b> A few dollars a month. No VPN/proxy, one device per household. PayPal can't be received in Bangladesh.<br><b>Join:</b> [APNA LINK YAHAN]"},
  bn:{kaam:"অ্যাপ ব্যাকগ্রাউন্ডে অব্যবহৃত ইন্টারনেট শেয়ার করে। সার্ভে ও গেমও আছে।",earn:"~$0.20/GB · সার্ভে $0.25–$2",min:"সর্বনিম্ন উত্তোলন মাত্র $5",detail:"<b>উত্তোলন:</b> PayPal / Bitcoin / গিফট কার্ড। PayPal ফি ~4% (সর্বনিম্ন $0.25), Bitcoin $2 ফ্ল্যাট। PayPal ২৪–৪৮ ঘণ্টায়।<br><b>রেফারেল বোনাস:</b> প্রথম ৩ পেআউটের প্রতিটিতে $1, সর্বোচ্চ $3। সাইনআপে সাথে সাথে বোনাস নেই।<br><b>সত্যি কথা:</b> মাসে কয়েক ডলার। VPN/প্রক্সি নয়, এক বাড়িতে এক ডিভাইস। বাংলাদেশে PayPal পাওয়া যায় না।"},
  hi:{kaam:"ऐप बैकग्राउंड में बिना इस्तेमाल का इंटरनेट शेयर करता है। सर्वे और गेम भी हैं।",earn:"~$0.20/GB · सर्वे $0.25–$2",min:"न्यूनतम विड्रॉअल सिर्फ़ $5",detail:"<b>विड्रॉअल:</b> PayPal / Bitcoin / गिफ्ट कार्ड। PayPal फीस ~4% (कम से कम $0.25), Bitcoin $2 फ्लैट। PayPal 24–48 घंटे में।<br><b>रेफ़रल बोनस:</b> पहले 3 पेआउट पर $1-$1, अधिकतम $3। तुरंत साइनअप बोनस नहीं।<br><b>सच:</b> महीने में कुछ डॉलर। VPN/प्रॉक्सी न करें, एक घर एक डिवाइस। बांग्लादेश में PayPal रिसीव नहीं होता।"},
  fil:{kaam:"Ibinabahagi ng app ang hindi mo nagagamit na internet sa background. May surveys at games din.",earn:"~$0.20/GB · surveys $0.25–$2",min:"Min. withdrawal $5 lang",detail:"<b>Withdrawal:</b> PayPal / Bitcoin / gift card. PayPal fee ~4% (min $0.25), Bitcoin $2 flat. PayPal sa loob ng 24–48 oras.<br><b>Referral bonus:</b> $1 sa bawat isa sa unang 3 payout, max $3. Walang instant signup bonus.<br><b>Totoong catch:</b> Ilang dolyar kada buwan. Walang VPN/proxy, isang device bawat bahay. Hindi makakatanggap ng PayPal sa Bangladesh."},
  id:{kaam:"Aplikasi membagikan internet yang tidak terpakai di latar belakang. Ada survei dan game juga.",earn:"~$0.20/GB · survei $0.25–$2",min:"Penarikan minimum hanya $5",detail:"<b>Penarikan:</b> PayPal / Bitcoin / gift card. Biaya PayPal ~4% (min $0.25), Bitcoin $2 flat. PayPal dalam 24–48 jam.<br><b>Bonus referral:</b> $1 pada masing-masing dari 3 pembayaran pertama, maks $3. Tidak ada bonus daftar instan.<br><b>Catatan jujur:</b> Beberapa dolar sebulan. Tanpa VPN/proxy, satu perangkat per rumah. PayPal tidak bisa diterima di Bangladesh."},zh:{kaam:"应用在后台分享你未使用的网络。还有问卷和可试玩的游戏。",earn:"~$0.20/GB · 问卷 $0.25–$2",min:"最低提现仅 $5",detail:"<b>提现：</b>PayPal / Bitcoin / 礼品卡。PayPal 手续费约 4%（最低 $0.25），Bitcoin 固定 $2。PayPal 24–48 小时到账。<br><b>推荐奖励：</b>前 3 次付款每次 $1，最高 $3。没有立即注册奖励。<br><b>真实情况：</b>每月几美元。不要用 VPN/代理，一个家庭一台设备。孟加拉国无法接收 PayPal。"},ru:{kaam:"Приложение делится вашим неиспользуемым интернетом в фоне. Есть также опросы и игры.",earn:"~$0.20/ГБ · опросы $0.25–$2",min:"Мин. вывод всего $5",detail:"<b>Вывод:</b> PayPal / Bitcoin / подарочная карта. Комиссия PayPal ~4% (мин. $0.25), Bitcoin — фиксированные $2. PayPal за 24–48 часов.<br><b>Реферальный бонус:</b> $1 с каждой из первых 3 выплат, макс. $3. Мгновенного бонуса за регистрацию нет.<br><b>Честный нюанс:</b> Несколько долларов в месяц. Без VPN/прокси, одно устройство на домохозяйство. В Бангладеш нельзя получать PayPal."},ur:{kaam:"ایپ پس منظر میں آپ کا غیر استعمال شدہ انٹرنیٹ شیئر کرتی ہے۔ سروے اور گیمز بھی شامل ہیں۔",earn:"~$0.20/GB · سروے $0.25–$2",min:"کم از کم نکاسی صرف $5",detail:"<b>نکاسی:</b> PayPal / Bitcoin / گفٹ کارڈ۔ PayPal فیس تقریباً 4% (کم از کم $0.25)، Bitcoin $2 فکسڈ۔ PayPal 24–48 گھنٹوں میں۔<br><b>ریفرل بونس:</b> پہلی 3 ادائیگیوں میں سے ہر ایک پر $1، زیادہ سے زیادہ $3۔ فوری سائن اپ بونس نہیں۔<br><b>سچی بات:</b> مہینے میں چند ڈالر۔ VPN/پراکسی نہیں، ایک گھر میں ایک ڈیوائس۔ بنگلہ دیش میں PayPal وصول نہیں ہو سکتا۔"}}},
-{name:"Gotchi Battler",tags:["global","free","game"],region:"rg_global",status:["st_series","pill-amber"],text:{
- en:{kaam:"Auto-battler game on desktop browser. You get 5 free Spirits, build a team, the fight happens on its own.",earn:"Tournament prizes — top players only",min:"Free entry · prizes in ETH / GHST to your wallet",detail:"<b>How much:</b> 74 ETH + 600,000 GHST across 48 free tournaments in a year. Genesis series 5–12 Dec, 10 ETH prize.<br><b>Honest catch:</b> Skill-based, not everyone wins. Doesn't run well on phones — use desktop. No need to buy crypto/NFTs. Never give your seed phrase."},
- bn:{kaam:"ডেস্কটপ ব্রাউজারে অটো-ব্যাটলার গেম। ৫টি ফ্রি Spirit পাবেন, টিম বানান, লড়াই নিজে নিজেই হয়।",earn:"টুর্নামেন্ট পুরস্কার — শুধু সেরা খেলোয়াড়দের",min:"এন্ট্রি ফ্রি · পুরস্কার ETH / GHST ওয়ালেটে",detail:"<b>কত:</b> বছরে ৪৮টি ফ্রি টুর্নামেন্টে 74 ETH + 600,000 GHST। Genesis সিরিজ ৫–১২ ডিসেম্বর, 10 ETH পুরস্কার।<br><b>সত্যি কথা:</b> দক্ষতার খেলা, সবাই জিতবে না। ফোনে ঠিকমতো চলে না, ডেস্কটপ ব্যবহার করুন। ক্রিপ্টো/NFT কেনা জরুরি নয়। সিড ফ্রেজ কখনো দেবেন না।"},
- hi:{kaam:"डेस्कटॉप ब्राउज़र पर ऑटो-बैटलर गेम। 5 फ्री Spirits मिलते हैं, टीम बनाओ, लड़ाई खुद होती है।",earn:"टूर्नामेंट इनाम — सिर्फ़ टॉप खिलाड़ियों को",min:"एंट्री फ्री · इनाम ETH / GHST वॉलेट में",detail:"<b>कितना:</b> साल भर के 48 फ्री टूर्नामेंट में 74 ETH + 600,000 GHST। Genesis सीरीज़ 5–12 दिसंबर, 10 ETH इनाम।<br><b>सच:</b> स्किल वाला है, हर कोई नहीं जीतेगा। फोन पर ठीक नहीं चलता, डेस्कटॉप इस्तेमाल करें। क्रिप्टो/NFT खरीदना ज़रूरी नहीं। सीड फ़्रेज़ कभी न दें।"},
- fil:{kaam:"Auto-battler game sa desktop browser. May 5 libreng Spirits ka, bumuo ng team, kusa ang laban.",earn:"Tournament prizes — top players lang",min:"Libreng entry · premyo ETH / GHST sa wallet mo",detail:"<b>Magkano:</b> 74 ETH + 600,000 GHST sa 48 libreng tournaments sa isang taon. Genesis series 5–12 Dis, 10 ETH premyo.<br><b>Totoong catch:</b> Skill-based, hindi lahat mananalo. Hindi maayos sa phone — desktop ang gamitin. Hindi kailangang bumili ng crypto/NFT. Huwag ibigay ang seed phrase."},
- id:{kaam:"Game auto-battler di browser desktop. Kamu dapat 5 Spirits gratis, buat tim, pertarungan berjalan sendiri.",earn:"Hadiah turnamen — hanya pemain teratas",min:"Masuk gratis · hadiah ETH / GHST ke dompetmu",detail:"<b>Berapa:</b> 74 ETH + 600.000 GHST di 48 turnamen gratis dalam setahun. Seri Genesis 5–12 Des, hadiah 10 ETH.<br><b>Catatan jujur:</b> Berbasis keahlian, tidak semua menang. Tidak berjalan baik di ponsel — pakai desktop. Tidak perlu membeli kripto/NFT. Jangan pernah berikan seed phrase."},zh:{kaam:"桌面浏览器上的自走棋游戏。你会得到 5 个免费 Spirit，组建队伍，战斗自动进行。",earn:"锦标赛奖品 — 仅限顶尖玩家",min:"免费参赛 · 奖品以 ETH / GHST 进入你的钱包",detail:"<b>多少：</b>一年 48 场免费锦标赛共 74 ETH + 600,000 GHST。Genesis 系列赛 12月5–12日，奖金 10 ETH。<br><b>真实情况：</b>靠技能，不是人人都能赢。在手机上运行不好 — 请用桌面电脑。无需购买加密货币/NFT。永远不要给出你的助记词。"},ru:{kaam:"Игра-автобаттлер в десктопном браузере. Вы получаете 5 бесплатных Spirits, собираете команду, бой идёт сам.",earn:"Турнирные призы — только лучшим игрокам",min:"Бесплатный вход · призы ETH / GHST в ваш кошелёк",detail:"<b>Сколько:</b> 74 ETH + 600 000 GHST в 48 бесплатных турнирах за год. Серия Genesis 5–12 дек, приз 10 ETH.<br><b>Честный нюанс:</b> Зависит от навыка, выигрывают не все. Плохо работает на телефонах — используйте компьютер. Покупать криптовалюту/NFT не нужно. Никогда не давайте seed-фразу."},ur:{kaam:"ڈیسک ٹاپ براؤزر پر آٹو بیٹلر گیم۔ آپ کو 5 مفت Spirits ملتے ہیں، ٹیم بنائیں، لڑائی خود ہوتی ہے۔",earn:"ٹورنامنٹ انعامات — صرف سرفہرست کھلاڑیوں کے لیے",min:"مفت داخلہ · انعامات ETH / GHST آپ کے والیٹ میں",detail:"<b>کتنا:</b> ایک سال میں 48 مفت ٹورنامنٹس میں 74 ETH + 600,000 GHST۔ Genesis سیریز 5–12 دسمبر، انعام 10 ETH۔<br><b>سچی بات:</b> مہارت پر مبنی ہے، سب نہیں جیتتے۔ فون پر اچھی طرح نہیں چلتا — ڈیسک ٹاپ استعمال کریں۔ کرپٹو/NFT خریدنا ضروری نہیں۔ اپنا سیڈ فریز کبھی نہ دیں۔"}}},
-{name:"Anichess",tags:["global","free","game"],region:"rg_global",status:["st_season","pill-amber"],text:{
- en:{kaam:"Chess with spells, free in the browser. No checkmate — capture the king, with 3 spells per match.",earn:"Season 11 Blitz: 600,000 CHECK prize pool",min:"Free Ranked + free weekly tournaments",detail:"<b>How much:</b> Tue/Thu tournaments 10,000 CHECK each, winner gets 2,000. Points — win 5, draw 2, loss 1. Top 40 share 100,000 CHECK, playoffs 21–27 Dec for 150,000 CHECK.<br><b>Honest catch:</b> Gambit Mode needs a buy-in — don't play it. Prizes are in tokens; cash value depends on the market."},
- bn:{kaam:"স্পেলসহ দাবা, ব্রাউজারে ফ্রি। চেকমেট নয় — রাজাকে ধরতে হবে, প্রতি ম্যাচে ৩টি স্পেল।",earn:"Season 11 Blitz: 600,000 CHECK পুরস্কার",min:"ফ্রি Ranked + ফ্রি সাপ্তাহিক টুর্নামেন্ট",detail:"<b>কত:</b> প্রতি মঙ্গল/বৃহস্পতি টুর্নামেন্ট 10,000 CHECK, বিজয়ী পায় 2,000। পয়েন্ট — জয় ৫, ড্র ২, হার ১। সেরা ৪০ জন 100,000 CHECK ভাগ পায়, প্লেঅফ ২১–২৭ ডিসেম্বর 150,000 CHECK-এর।<br><b>সত্যি কথা:</b> Gambit Mode-এ buy-in লাগে, ওটা খেলবেন না। পুরস্কার টোকেনে, নগদ মূল্য বাজারের উপর নির্ভর করে।"},
- hi:{kaam:"स्पेल वाली शतरंज, ब्राउज़र पर फ्री। चेकमेट नहीं — राजा को पकड़ना है, हर मैच में 3 स्पेल।",earn:"Season 11 Blitz: 600,000 CHECK इनाम पूल",min:"फ्री Ranked + फ्री साप्ताहिक टूर्नामेंट",detail:"<b>कितना:</b> हर मंगल/गुरु टूर्नामेंट 10,000 CHECK, विजेता को 2,000। पॉइंट — जीत 5, ड्रॉ 2, हार 1। टॉप 40 को 100,000 CHECK, प्लेऑफ़ 21–27 दिसंबर में 150,000 CHECK।<br><b>सच:</b> Gambit Mode में buy-in लगता है, वो न खेलें। इनाम टोकन में है, नकद कीमत बाज़ार पर निर्भर करेगी।"},
- fil:{kaam:"Chess na may spells, libre sa browser. Walang checkmate — hulihin ang king, 3 spells bawat match.",earn:"Season 11 Blitz: 600,000 CHECK prize pool",min:"Libreng Ranked + libreng weekly tournaments",detail:"<b>Magkano:</b> Tue/Thu tournaments 10,000 CHECK bawat isa, winner ay 2,000. Points — panalo 5, draw 2, talo 1. Top 40 ay maghahati sa 100,000 CHECK, playoffs 21–27 Dis para sa 150,000 CHECK.<br><b>Totoong catch:</b> May buy-in ang Gambit Mode — huwag laruin. Token ang premyo; depende sa market ang cash value."},
- id:{kaam:"Catur dengan mantra, gratis di browser. Tanpa skakmat — tangkap rajanya, 3 mantra per pertandingan.",earn:"Season 11 Blitz: hadiah 600.000 CHECK",min:"Ranked gratis + turnamen mingguan gratis",detail:"<b>Berapa:</b> Turnamen Sel/Kam masing-masing 10.000 CHECK, pemenang dapat 2.000. Poin — menang 5, seri 2, kalah 1. 40 teratas berbagi 100.000 CHECK, playoff 21–27 Des sebesar 150.000 CHECK.<br><b>Catatan jujur:</b> Gambit Mode butuh buy-in — jangan mainkan. Hadiah dalam token; nilai tunai tergantung pasar."},zh:{kaam:"带法术的国际象棋，在浏览器中免费玩。没有将死 — 要吃掉国王，每局 3 个法术。",earn:"Season 11 Blitz：600,000 CHECK 奖池",min:"免费 Ranked + 免费每周锦标赛",detail:"<b>多少：</b>周二/周四锦标赛每场 10,000 CHECK，冠军得 2,000。积分 — 胜 5，平 2，负 1。前 40 名瓜分 100,000 CHECK，12月21–27日季后赛奖金 150,000 CHECK。<br><b>真实情况：</b>Gambit Mode 需要买入 — 不要玩。奖品是代币；现金价值取决于市场。"},ru:{kaam:"Шахматы с заклинаниями, бесплатно в браузере. Мата нет — нужно захватить короля, 3 заклинания на матч.",earn:"Season 11 Blitz: призовой фонд 600 000 CHECK",min:"Бесплатный Ranked + бесплатные еженедельные турниры",detail:"<b>Сколько:</b> турниры во вторник/четверг по 10 000 CHECK, победитель получает 2 000. Очки — победа 5, ничья 2, поражение 1. Топ-40 делят 100 000 CHECK, плей-офф 21–27 дек на 150 000 CHECK.<br><b>Честный нюанс:</b> В Gambit Mode нужен бай-ин — не играйте в него. Призы в токенах; денежная стоимость зависит от рынка."},ur:{kaam:"جادوؤں والی شطرنج، براؤزر میں مفت۔ چیک میٹ نہیں — بادشاہ کو پکڑنا ہے، ہر میچ میں 3 جادو۔",earn:"Season 11 Blitz: 600,000 CHECK انعامی پول",min:"مفت Ranked + مفت ہفتہ وار ٹورنامنٹس",detail:"<b>کتنا:</b> منگل/جمعرات ٹورنامنٹس ہر ایک 10,000 CHECK، فاتح کو 2,000 ملتا ہے۔ پوائنٹس — جیت 5، ڈرا 2، ہار 1۔ سرفہرست 40 افراد 100,000 CHECK بانٹتے ہیں، پلے آف 21–27 دسمبر 150,000 CHECK کے لیے۔<br><b>سچی بات:</b> Gambit Mode میں بائی اِن چاہیے — وہ نہ کھیلیں۔ انعامات ٹوکنز میں ہیں؛ نقد قیمت مارکیٹ پر منحصر ہے۔"}}},
-{name:"Predict.fun — claim reminder",tags:["global"],region:"rg_eligible",status:["st_claim","pill-red"],text:{
- en:{kaam:"$PREDICT claim for Season 1 points holders. Joining now gets you nothing.",earn:"Instant Unlock 35% or Vesting 100% (12 months)",min:"Claim from 11 Dec, 2:30 PM IST",detail:"<b>Honest catch:</b> The deadline to choose an option (12:30 PM IST) has passed — anyone who didn't choose gets vesting. Connect the same wallet on the official predict.fun. No fee unlocks a claim."},
- bn:{kaam:"Season 1 পয়েন্টধারীদের জন্য $PREDICT ক্লেইম। এখন যোগ দিলে কিছুই মিলবে না।",earn:"Instant Unlock 35% অথবা Vesting 100% (১২ মাস)",min:"ক্লেইম ১১ ডিসেম্বর, দুপুর ২:৩০ IST থেকে",detail:"<b>সত্যি কথা:</b> অপশন বাছার সময়সীমা (দুপুর ১২:৩০ IST) শেষ — যারা বাছেননি, তারা vesting পাবেন। অফিসিয়াল predict.fun-এ একই ওয়ালেট সংযোগ করুন। কোনো ফি দিয়ে ক্লেইম আনলক হয় না।"},
- hi:{kaam:"Season 1 पॉइंट वालों के लिए $PREDICT क्लेम। नए जुड़ने से कुछ नहीं मिलेगा।",earn:"Instant Unlock 35% या Vesting 100% (12 महीने)",min:"क्लेम 11 दिसंबर, दोपहर 2:30 IST से",detail:"<b>सच:</b> विकल्प चुनने की समय-सीमा (दोपहर 12:30 IST) निकल गई — जिन्होंने नहीं चुना, उन्हें vesting मिलेगा। ऑफ़िशियल predict.fun पर वही वॉलेट जोड़ें। कोई फीस देकर क्लेम अनलॉक नहीं होता।"},
- fil:{kaam:"$PREDICT claim para sa Season 1 points holders. Walang makukuha ang bagong sali.",earn:"Instant Unlock 35% o Vesting 100% (12 buwan)",min:"Claim mula 11 Dis, 2:30 PM IST",detail:"<b>Totoong catch:</b> Lumipas na ang deadline sa pagpili ng option (12:30 PM IST) — vesting ang makukuha ng hindi pumili. Ikonekta ang parehong wallet sa official predict.fun. Walang fee na nag-a-unlock ng claim."},
- id:{kaam:"Klaim $PREDICT untuk pemegang poin Season 1. Bergabung sekarang tidak dapat apa-apa.",earn:"Instant Unlock 35% atau Vesting 100% (12 bulan)",min:"Klaim mulai 11 Des, 14.30 IST",detail:"<b>Catatan jujur:</b> Batas waktu memilih opsi (12.30 IST) sudah lewat — yang tidak memilih mendapat vesting. Hubungkan dompet yang sama di predict.fun resmi. Tidak ada biaya untuk membuka klaim."},zh:{kaam:"Season 1 积分持有者的 $PREDICT 领取。现在加入什么都得不到。",earn:"Instant Unlock 35% 或 Vesting 100%（12 个月）",min:"12月11日下午 2:30 IST 起可领取",detail:"<b>真实情况：</b>选择选项的截止时间（下午 12:30 IST）已过 — 没选的人将获得 vesting。在官方 predict.fun 上连接同一个钱包。任何费用都不能解锁领取。"},ru:{kaam:"Получение $PREDICT для держателей очков Season 1. Вступление сейчас ничего не даст.",earn:"Instant Unlock 35% или Vesting 100% (12 месяцев)",min:"Получение с 11 дек, 14:30 IST",detail:"<b>Честный нюанс:</b> Срок выбора варианта (12:30 IST) прошёл — кто не выбрал, получит vesting. Подключите тот же кошелёк на официальном predict.fun. Никакая плата не разблокирует получение."},ur:{kaam:"Season 1 پوائنٹس رکھنے والوں کے لیے $PREDICT کلیم۔ اب شامل ہونے سے کچھ نہیں ملے گا۔",earn:"Instant Unlock 35% یا Vesting 100% (12 ماہ)",min:"11 دسمبر، دوپہر 2:30 IST سے کلیم",detail:"<b>سچی بات:</b> آپشن چننے کی آخری تاریخ (دوپہر 12:30 IST) گزر چکی ہے — جس نے نہیں چنا اسے vesting ملے گی۔ سرکاری predict.fun پر وہی والیٹ جوڑیں۔ کوئی فیس کلیم نہیں کھولتی۔"}}},
+{name:"PollPe",tags:["global","india","free","referral"],region:"rg_indiaGlobal",status:["st_new","pill-green"],text:{
+ en:{kaam:"Free survey app, live in India and globally. Fill your profile, answer paid surveys and quick daily polls. Easier option: daily polls and app / game offers.",earn:"Coins per survey — amount varies by survey",min:"Min. withdrawal ₹50 in India (UPI / bank) · $5 outside India (PayPal / Amazon.com gift card)",detail:"<b>Referral:</b> You and your friend both earn a bonus on their first cashout — check the Refer & Earn screen for the exact amount. Join: [APNA LINK YAHAN]<br><b>Honest catch:</b> Many surveys screen you out and some days there are no surveys. Pocket money only, not a salary. Never pay a fee to unlock a withdrawal and never share your UPI PIN / OTP.<br><b>Source:</b> PollPe Help Center — pollpe.app/help/withdrawals"}}},
+{name:"Gotchi Battler",tags:["global","free","game"],region:"rg_global",status:["st_series","pill-red"],text:{
+ en:{kaam:"Free desktop auto-battler with 5 free Spirits. The Genesis series ran 5–12 Dec 2026 and ends today, 12 Dec — this is not a fresh start.",earn:"Tournament prizes in ETH / GHST — top players only",min:"Free entry · prizes to your wallet",detail:"<b>Honest catch:</b> Skill-based, so not everyone wins, and the Genesis series ends today. Use desktop, not phone. No need to buy crypto / NFTs. Never give your seed phrase."}}},
+{name:"Anichess Season 11 Blitz",tags:["global","free","game"],region:"rg_global",status:["st_season","pill-amber"],text:{
+ en:{kaam:"Free ranked Blitz chess (5+3) with a spell-ban draft, live until 27 Dec 2026, playoffs 21–27 Dec. Created by Animoca Brands with Chess.com.",earn:"600,000 CHECK prize pool — top players only",min:"Free Ranked · Tue / Thu 13:00 UTC tournaments, top 10 paid",detail:"<b>Honest catch:</b> Prizes go to top players only. Gambit Mode needs a CHECK buy-in — avoid it for free play. Token cash value depends on the market. Never give your seed phrase."}}},
 {name:"GPay referral",tags:["india","free","referral"],region:"rg_india",status:["st_tomorrow","pill-line"],text:{
  en:{kaam:"Invite a friend to Google Pay. The work is just sending the link and your friend's first transaction.",earn:"Referral reward — details in tomorrow's post",min:"Money straight to bank / UPI",detail:"<b>Honest catch:</b> India only. The exact reward and conditions will be in tomorrow's channel post — don't join through anyone else's link before reading it."},
  bn:{kaam:"বন্ধুকে Google Pay-তে আমন্ত্রণ জানান। কাজ শুধু লিংক পাঠানো আর বন্ধুর প্রথম লেনদেন।",earn:"রেফারেল পুরস্কার — বিবরণ কালকের পোস্টে",min:"টাকা সরাসরি ব্যাংক / UPI-তে",detail:"<b>সত্যি কথা:</b> শুধু ভারতের জন্য। সঠিক পরিমাণ ও শর্ত কালকের চ্যানেল পোস্টে থাকবে — না পড়ে অন্য কারো লিংক দিয়ে যোগ দেবেন না।"},
@@ -782,11 +943,7 @@ var OPTIONS = [
  fil:{kaam:"Mag-imbita ng kaibigan sa Google Pay. Ang trabaho ay ipadala lang ang link at ang unang transaction ng kaibigan mo.",earn:"Referral reward — detalye sa post bukas",min:"Pera diretso sa bank / UPI",detail:"<b>Totoong catch:</b> India lang. Ang eksaktong reward at kondisyon ay nasa post ng channel bukas — huwag sumali gamit ang link ng iba bago basahin ito."},
  id:{kaam:"Undang teman ke Google Pay. Pekerjaannya hanya mengirim link dan transaksi pertama temanmu.",earn:"Hadiah referral — detail di postingan besok",min:"Uang langsung ke bank / UPI",detail:"<b>Catatan jujur:</b> Hanya India. Jumlah pasti dan syaratnya ada di postingan channel besok — jangan bergabung lewat link orang lain sebelum membacanya."},zh:{kaam:"邀请朋友使用 Google Pay。工作只是发送链接和朋友的第一笔交易。",earn:"推荐奖励 — 详情见明天的帖子",min:"钱直接进入银行 / UPI",detail:"<b>真实情况：</b>仅限印度。确切奖励和条件将在明天的频道帖子中 — 在阅读之前不要通过别人的链接加入。"},ru:{kaam:"Пригласите друга в Google Pay. Работа — просто отправить ссылку и первая транзакция друга.",earn:"Реферальная награда — подробности в завтрашнем посте",min:"Деньги прямо в банк / UPI",detail:"<b>Честный нюанс:</b> Только Индия. Точная награда и условия будут в завтрашнем посте канала — не вступайте по чужой ссылке, не прочитав его."},ur:{kaam:"دوست کو Google Pay پر دعوت دیں۔ کام صرف لنک بھیجنا اور دوست کی پہلی لین دین ہے۔",earn:"ریفرل انعام — تفصیل کل کی پوسٹ میں",min:"پیسے سیدھا بینک / UPI میں",detail:"<b>سچی بات:</b> صرف بھارت۔ درست انعام اور شرائط کل کی چینل پوسٹ میں ہوں گی — اسے پڑھنے سے پہلے کسی اور کے لنک سے شامل نہ ہوں۔"}}},
 {name:"SproutGigs",tags:["global","free"],region:"rg_global",status:["st_dec13","pill-line"],text:{
- en:{kaam:"Small online tasks — signups, follows, simple gigs. Take only the tasks you understand.",earn:"Each task pays separately",min:"Withdrawal details in the 13 Dec post",detail:"<b>Honest catch:</b> The tasks are small and so is the money — weigh it against your time. Full details, minimum withdrawal and method will be clearly written in the 13 Dec post."},
- bn:{kaam:"ছোট ছোট অনলাইন টাস্ক — সাইনআপ, ফলো, সহজ গিগ। যেটা বুঝবেন সেটাই নিন।",earn:"প্রতিটি টাস্কের আলাদা টাকা",min:"উত্তোলনের বিবরণ ১৩ ডিসেম্বরের পোস্টে",detail:"<b>সত্যি কথা:</b> টাস্ক ছোট, টাকাও ছোট — সময়ের হিসাব করে করুন। পুরো বিবরণ, সর্বনিম্ন উত্তোলন ও উপায় ১৩ ডিসেম্বরের পোস্টে পরিষ্কার লেখা থাকবে।"},
- hi:{kaam:"छोटे-छोटे ऑनलाइन टास्क — साइनअप, फ़ॉलो, आसान गिग। जो टास्क समझ आए वही लें।",earn:"हर टास्क का अलग पैसा",min:"विड्रॉअल की जानकारी 13 दिसंबर की पोस्ट में",detail:"<b>सच:</b> टास्क छोटे हैं, पैसा भी छोटा है — समय के हिसाब से सोचकर करें। पूरी जानकारी, न्यूनतम विड्रॉअल और तरीका 13 दिसंबर की पोस्ट में साफ़ लिखा होगा।"},
- fil:{kaam:"Maliliit na online tasks — signups, follows, simpleng gigs. Kunin lang ang tasks na naiintindihan mo.",earn:"Bawat task ay may sariling bayad",min:"Detalye ng withdrawal sa post sa 13 Dis",detail:"<b>Totoong catch:</b> Maliliit ang tasks at ganoon din ang pera — timbangin laban sa oras mo. Buong detalye, minimum withdrawal at paraan ay malinaw na isusulat sa post sa 13 Dis."},
- id:{kaam:"Tugas online kecil — daftar, follow, gig sederhana. Ambil hanya tugas yang kamu pahami.",earn:"Setiap tugas dibayar terpisah",min:"Detail penarikan di postingan 13 Des",detail:"<b>Catatan jujur:</b> Tugasnya kecil dan uangnya juga kecil — pertimbangkan waktumu. Detail lengkap, penarikan minimum dan caranya akan ditulis jelas di postingan 13 Des."},zh:{kaam:"小型在线任务 — 注册、关注、简单零工。只接你理解的任务。",earn:"每个任务单独付款",min:"提现详情见12月13日帖子",detail:"<b>真实情况：</b>任务小，钱也少 — 要权衡你的时间。完整详情、最低提现额和方式将在12月13日的帖子中写清楚。"},ru:{kaam:"Небольшие онлайн-задания — регистрации, подписки, простые гигы. Берите только те задания, которые понимаете.",earn:"Каждое задание оплачивается отдельно",min:"Подробности вывода в посте 13 дек",detail:"<b>Честный нюанс:</b> Задания небольшие, и деньги тоже — соизмеряйте со своим временем. Полные подробности, минимальный вывод и способ будут чётко написаны в посте 13 дек."},ur:{kaam:"چھوٹے آن لائن کام — سائن اپ، فالو، سادہ گگز۔ صرف وہ کام لیں جو آپ سمجھتے ہیں۔",earn:"ہر کام کی الگ ادائیگی",min:"نکاسی کی تفصیل 13 دسمبر کی پوسٹ میں",detail:"<b>سچی بات:</b> کام چھوٹے ہیں اور پیسے بھی — اپنے وقت کے مقابلے میں تولیں۔ مکمل تفصیل، کم از کم نکاسی اور طریقہ 13 دسمبر کی پوسٹ میں صاف لکھا ہوگا۔"}}},
+ en:{kaam:"Small online tasks — signups, follows, simple gigs. Take only the tasks you understand.",earn:"Each task pays separately",min:"Withdrawal details in the 14 Dec post",detail:"<b>Honest catch:</b> The tasks are small and so is the money — weigh it against your time. Full details, minimum withdrawal and method will be clearly written in the 14 Dec post."}}},
 {name:"EarnKaro",tags:["india","free","referral"],region:"rg_india",status:["st_referral","pill-green"],text:{
  en:{kaam:"Send shopping deal links to friends. When a friend buys, you earn commission.",earn:"Commission on every sale",min:"Money to bank / UPI",detail:"<b>Honest catch:</b> This only works if your friends actually shop online. Without an audience, earnings will be slow — start small."},
  bn:{kaam:"বন্ধুদের শপিং ডিলের লিংক পাঠান। বন্ধু কিনলে আপনি কমিশন পাবেন।",earn:"প্রতিটি বিক্রিতে কমিশন",min:"টাকা ব্যাংক / UPI-তে",detail:"<b>সত্যি কথা:</b> এটা তখনই কাজ করে যখন বন্ধুরা সত্যিই অনলাইনে কেনাকাটা করে। দর্শক ছাড়া আয় ধীর হবে — ছোট করে শুরু করুন।"},
@@ -808,14 +965,14 @@ var OPTIONS = [
 ];
 
 var POSTS = {
-en:["Pawns.app — Do nothing, still earn + surveys","","What is the work?","The app runs in the background on your phone / computer and shares your unused internet. Surveys and games are included too — pick what you like. Don't use a VPN / proxy; one device per household.","","How much will you earn?","About $0.20 per GB shared, surveys $0.25-$2. A few dollars a month — side money, not a salary.","","How do you withdraw?","At just $5 via PayPal / Bitcoin / gift card. PayPal fee ~4% (min $0.25), Bitcoin $2 flat. PayPal usually arrives in 24-48 hours.","","For Bangladesh: PayPal can't be received there, so check the Bitcoin / gift card option before joining.","","Referral bonus: join through my link and you also get up to $3 — $1 on your first payout, $1 on the second, $1 on the third. No instant $1 at signup.","","Join: [YOUR LINK HERE]","This is my referral link — I earn 10% of your withdrawals for life, your money is not reduced, the company pays it separately.","","Channel: https://t.me/+s3GFwEYN0E1lMGQ9","Owner: @noxvaita"].join("\n"),
-bn:["Pawns.app — কিছু না করেও আয় + সার্ভে","","কাজ কী?","অ্যাপ ফোন / কম্পিউটারে ব্যাকগ্রাউন্ডে চলে এবং অব্যবহৃত ইন্টারনেট শেয়ার করে। সার্ভে ও গেমও আছে — যেটা পছন্দ সেটাই করুন। VPN / প্রক্সি নয়; এক বাড়িতে এক ডিভাইস।","","কত পাবেন?","শেয়ার করা প্রতি GB-তে প্রায় $0.20, সার্ভে $0.25-$2। মাসে কয়েক ডলার — পাশের আয়, বেতন নয়।","","টাকা তুলবেন কীভাবে?","মাত্র $5 হলেই PayPal / Bitcoin / গিফট কার্ডে। PayPal ফি ~4% (সর্বনিম্ন $0.25), Bitcoin $2 ফ্ল্যাট। PayPal সাধারণত ২৪-৪৮ ঘণ্টায় আসে।","","বাংলাদেশের জন্য: সেখানে PayPal পাওয়া যায় না, তাই Bitcoin / গিফট কার্ড অপশন দেখে যোগ দিন।","","রেফারেল বোনাস: আমার লিংক দিয়ে যোগ দিলে আপনিও $3 পর্যন্ত পাবেন — প্রথম পেআউটে $1, দ্বিতীয়তে $1, তৃতীয়তে $1। সাইনআপে সাথে সাথে $1 নয়।","","যোগ দিন: [আপনার লিংক এখানে]","এটা আমার রেফারেল লিংক — আপনার উত্তোলনের 10% আমি আজীবন পাব, আপনার টাকা কমবে না, কোম্পানি আলাদা করে দেয়।","","চ্যানেল: https://t.me/+s3GFwEYN0E1lMGQ9","মালিক: @noxvaita"].join("\n"),
-hi:["Pawns.app — कुछ मत करो, फिर भी कमाओ + सर्वे","","काम क्या है?","ऐप फोन / कंप्यूटर पर बैकग्राउंड में चलता है और बिना इस्तेमाल का इंटरनेट शेयर होता है। सर्वे और गेम भी हैं — जो पसंद आए वही करें। VPN / प्रॉक्सी न करें; एक घर एक डिवाइस।","","कितना मिलेगा?","शेयर किए प्रति GB पर करीब $0.20, सर्वे $0.25-$2। महीने में कुछ डॉलर — साइड की कमाई, सैलरी नहीं।","","विड्रॉअल कैसे?","सिर्फ़ $5 पर PayPal / Bitcoin / गिफ्ट कार्ड से। PayPal फीस ~4% (कम से कम $0.25), Bitcoin $2 फ्लैट। PayPal आमतौर पर 24-48 घंटे में आता है।","","बांग्लादेश के लिए: वहाँ PayPal रिसीव नहीं होता, इसलिए Bitcoin / गिफ्ट कार्ड विकल्प देखकर जुड़ें।","","रेफ़रल बोनस: मेरे लिंक से जुड़ेंगे तो आपको भी $3 तक मिलेगा — पहले पेआउट पर $1, दूसरे पर $1, तीसरे पर $1। शुरुआत में तुरंत $1 नहीं।","","जुड़ें: [आपका लिंक यहाँ]","ये मेरा रेफ़रल लिंक है — आपके विड्रॉअल का 10% मुझे लाइफ़टाइम मिलेगा, आपका पैसा कम नहीं होगा, कंपनी अलग से देती है।","","चैनल: https://t.me/+s3GFwEYN0E1lMGQ9","मालिक: @noxvaita"].join("\n"),
-fil:["Pawns.app — Walang gawin, kumita pa rin + surveys","","Ano ang trabaho?","Tumatakbo ang app sa background ng phone / computer at ibinabahagi ang hindi nagagamit na internet. May surveys at games din — piliin ang gusto mo. Walang VPN / proxy; isang device bawat bahay.","","Magkano ang kikitain?","Mga $0.20 bawat GB na na-share, surveys $0.25-$2. Ilang dolyar kada buwan — side money, hindi sahod.","","Paano mag-withdraw?","Sa $5 lang via PayPal / Bitcoin / gift card. PayPal fee ~4% (min $0.25), Bitcoin $2 flat. Karaniwang dumarating ang PayPal sa loob ng 24-48 oras.","","Para sa Bangladesh: hindi makakatanggap ng PayPal doon, kaya tingnan ang Bitcoin / gift card option bago sumali.","","Referral bonus: sumali gamit ang link ko at makakakuha ka rin ng hanggang $3 — $1 sa unang payout, $1 sa pangalawa, $1 sa pangatlo. Walang instant na $1 sa signup.","","Sumali: [LINK MO DITO]","Ito ang referral link ko — kikita ako ng 10% ng withdrawals mo habambuhay, hindi mababawasan ang pera mo, hiwalay itong binabayaran ng kumpanya.","","Channel: https://t.me/+s3GFwEYN0E1lMGQ9","May-ari: @noxvaita"].join("\n"),
-id:["Pawns.app — Tidak melakukan apa-apa, tetap menghasilkan + survei","","Apa pekerjaannya?","Aplikasi berjalan di latar belakang ponsel / komputer dan membagikan internet yang tidak terpakai. Ada survei dan game juga — pilih yang kamu suka. Tanpa VPN / proxy; satu perangkat per rumah.","","Berapa penghasilannya?","Sekitar $0.20 per GB yang dibagikan, survei $0.25-$2. Beberapa dolar sebulan — uang sampingan, bukan gaji.","","Bagaimana cara menarik?","Hanya di $5 via PayPal / Bitcoin / gift card. Biaya PayPal ~4% (min $0.25), Bitcoin $2 flat. PayPal biasanya tiba dalam 24-48 jam.","","Untuk Bangladesh: PayPal tidak bisa diterima di sana, jadi periksa opsi Bitcoin / gift card sebelum bergabung.","","Bonus referral: gabung lewat link saya dan kamu juga dapat hingga $3 — $1 pada pembayaran pertama, $1 pada kedua, $1 pada ketiga. Tidak ada $1 instan saat daftar.","","Gabung: [LINK KAMU DI SINI]","Ini link referral saya — saya mendapat 10% dari penarikanmu seumur hidup, uangmu tidak berkurang, perusahaan membayarnya secara terpisah.","","Channel: https://t.me/+s3GFwEYN0E1lMGQ9","Pemilik: @noxvaita"].join("\n"),
-zh:["Pawns.app — 什么都不做，也能赚钱 + 问卷","","工作是什么？","应用在你的手机 / 电脑后台运行，分享你未使用的网络。还有问卷和游戏 — 选你喜欢的。不要用 VPN / 代理；一个家庭一台设备。","","能赚多少？","每分享 1 GB 约 $0.20，问卷 $0.25-$2。每月几美元 — 副业收入，不是工资。","","怎么提现？","只需 $5 即可通过 PayPal / Bitcoin / 礼品卡提现。PayPal 手续费约 4%（最低 $0.25），Bitcoin 固定 $2。PayPal 通常 24-48 小时到账。","","孟加拉国用户注意：那里无法接收 PayPal，加入前请查看 Bitcoin / 礼品卡选项。","","推荐奖励：通过我的链接加入，你也能得到最高 $3 — 第一次付款 $1，第二次 $1，第三次 $1。注册时没有立即到账的 $1。","","加入：[你的链接放这里]","这是我的推荐链接 — 我将终身获得你提现金额的 10%，你的钱不会减少，由公司另行支付。","","频道：https://t.me/+s3GFwEYN0E1lMGQ9","频道主：@noxvaita"].join("\n"),
-ru:["Pawns.app — Ничего не делайте и зарабатывайте + опросы","","В чём работа?","Приложение работает в фоне на телефоне / компьютере и делится вашим неиспользуемым интернетом. Есть также опросы и игры — выбирайте, что нравится. Без VPN / прокси; одно устройство на домохозяйство.","","Сколько вы заработаете?","Около $0.20 за каждый переданный ГБ, опросы $0.25-$2. Несколько долларов в месяц — подработка, а не зарплата.","","Как вывести?","Всего при $5 через PayPal / Bitcoin / подарочную карту. Комиссия PayPal ~4% (мин. $0.25), Bitcoin — фиксированные $2. PayPal обычно приходит за 24-48 часов.","","Для Бангладеш: там нельзя получать PayPal, поэтому перед вступлением проверьте вариант Bitcoin / подарочной карты.","","Реферальный бонус: вступайте по моей ссылке и получите до $3 — $1 при первой выплате, $1 при второй, $1 при третьей. Мгновенного $1 при регистрации нет.","","Вступить: [ВАША ССЫЛКА ЗДЕСЬ]","Это моя реферальная ссылка — я пожизненно получаю 10% от ваших выводов, ваши деньги не уменьшаются, компания платит отдельно.","","Канал: https://t.me/+s3GFwEYN0E1lMGQ9","Владелец: @noxvaita"].join("\n"),
-ur:["Pawns.app — کچھ نہ کریں، پھر بھی کمائیں + سروے","","کام کیا ہے؟","ایپ آپ کے فون / کمپیوٹر پر پس منظر میں چلتی ہے اور آپ کا غیر استعمال شدہ انٹرنیٹ شیئر کرتی ہے۔ سروے اور گیمز بھی شامل ہیں — جو پسند آئے وہ چنیں۔ VPN / پراکسی نہیں؛ ایک گھر میں ایک ڈیوائس۔","","کتنا کمائیں گے؟","فی GB شیئر کرنے پر تقریباً $0.20، سروے $0.25-$2۔ مہینے میں چند ڈالر — اضافی آمدنی، تنخواہ نہیں۔","","نکاسی کیسے ہوگی؟","صرف $5 پر PayPal / Bitcoin / گفٹ کارڈ کے ذریعے۔ PayPal فیس تقریباً 4% (کم از کم $0.25)، Bitcoin $2 فکسڈ۔ PayPal عام طور پر 24-48 گھنٹوں میں آ جاتا ہے۔","","بنگلہ دیش کے لیے: وہاں PayPal وصول نہیں ہو سکتا، اس لیے شامل ہونے سے پہلے Bitcoin / گفٹ کارڈ آپشن دیکھ لیں۔","","ریفرل بونس: میرے لنک سے شامل ہوں اور آپ کو بھی $3 تک ملے گا — پہلی ادائیگی پر $1، دوسری پر $1، تیسری پر $1۔ سائن اپ پر فوری $1 نہیں۔","","شامل ہوں: [آپ کا لنک یہاں]","یہ میرا ریفرل لنک ہے — مجھے آپ کی نکاسی کا 10% تاحیات ملے گا، آپ کے پیسے کم نہیں ہوں گے، کمپنی الگ سے ادا کرتی ہے۔","","چینل: https://t.me/+s3GFwEYN0E1lMGQ9","مالک: @noxvaita"].join("\n")
+en:["Pawns.app — Do nothing, still earn + surveys","","What is the work?","The app runs in the background on your phone / computer and shares your unused internet. Surveys and games are included too — pick what you like. Don't use a VPN / proxy; one device per household.","","How much will you earn?","About $0.20 per GB shared, surveys $0.25-$2. A few dollars a month — side money, not a salary.","","How do you withdraw?","At just $5 via PayPal / Bitcoin / gift card. PayPal fee ~4% (min $0.25), Bitcoin $2 flat. PayPal usually arrives in 24-48 hours.","","For Bangladesh: PayPal can't be received there, so check the Bitcoin / gift card option before joining.","","Referral bonus: join through my link and you also get up to $3 — $1 on your first payout, $1 on the second, $1 on the third. No instant $1 at signup.","","Join: [APNA LINK YAHAN]","This is my referral link — I earn 10% of your withdrawals for life, your money is not reduced, the company pays it separately.","","Channel: https://t.me/+s3GFwEYN0E1lMGQ9","Owner: @noxvaita"].join("\n"),
+bn:["Pawns.app — কিছু না করেও আয় + সার্ভে","","কাজ কী?","অ্যাপ ফোন / কম্পিউটারে ব্যাকগ্রাউন্ডে চলে এবং অব্যবহৃত ইন্টারনেট শেয়ার করে। সার্ভে ও গেমও আছে — যেটা পছন্দ সেটাই করুন। VPN / প্রক্সি নয়; এক বাড়িতে এক ডিভাইস।","","কত পাবেন?","শেয়ার করা প্রতি GB-তে প্রায় $0.20, সার্ভে $0.25-$2। মাসে কয়েক ডলার — পাশের আয়, বেতন নয়।","","টাকা তুলবেন কীভাবে?","মাত্র $5 হলেই PayPal / Bitcoin / গিফট কার্ডে। PayPal ফি ~4% (সর্বনিম্ন $0.25), Bitcoin $2 ফ্ল্যাট। PayPal সাধারণত ২৪-৪৮ ঘণ্টায় আসে।","","বাংলাদেশের জন্য: সেখানে PayPal পাওয়া যায় না, তাই Bitcoin / গিফট কার্ড অপশন দেখে যোগ দিন।","","রেফারেল বোনাস: আমার লিংক দিয়ে যোগ দিলে আপনিও $3 পর্যন্ত পাবেন — প্রথম পেআউটে $1, দ্বিতীয়তে $1, তৃতীয়তে $1। সাইনআপে সাথে সাথে $1 নয়।","","যোগ দিন: [APNA LINK YAHAN]","এটা আমার রেফারেল লিংক — আপনার উত্তোলনের 10% আমি আজীবন পাব, আপনার টাকা কমবে না, কোম্পানি আলাদা করে দেয়।","","চ্যানেল: https://t.me/+s3GFwEYN0E1lMGQ9","মালিক: @noxvaita"].join("\n"),
+hi:["Pawns.app — कुछ मत करो, फिर भी कमाओ + सर्वे","","काम क्या है?","ऐप फोन / कंप्यूटर पर बैकग्राउंड में चलता है और बिना इस्तेमाल का इंटरनेट शेयर होता है। सर्वे और गेम भी हैं — जो पसंद आए वही करें। VPN / प्रॉक्सी न करें; एक घर एक डिवाइस।","","कितना मिलेगा?","शेयर किए प्रति GB पर करीब $0.20, सर्वे $0.25-$2। महीने में कुछ डॉलर — साइड की कमाई, सैलरी नहीं।","","विड्रॉअल कैसे?","सिर्फ़ $5 पर PayPal / Bitcoin / गिफ्ट कार्ड से। PayPal फीस ~4% (कम से कम $0.25), Bitcoin $2 फ्लैट। PayPal आमतौर पर 24-48 घंटे में आता है।","","बांग्लादेश के लिए: वहाँ PayPal रिसीव नहीं होता, इसलिए Bitcoin / गिफ्ट कार्ड विकल्प देखकर जुड़ें।","","रेफ़रल बोनस: मेरे लिंक से जुड़ेंगे तो आपको भी $3 तक मिलेगा — पहले पेआउट पर $1, दूसरे पर $1, तीसरे पर $1। शुरुआत में तुरंत $1 नहीं।","","जुड़ें: [APNA LINK YAHAN]","ये मेरा रेफ़रल लिंक है — आपके विड्रॉअल का 10% मुझे लाइफ़टाइम मिलेगा, आपका पैसा कम नहीं होगा, कंपनी अलग से देती है।","","चैनल: https://t.me/+s3GFwEYN0E1lMGQ9","मालिक: @noxvaita"].join("\n"),
+fil:["Pawns.app — Walang gawin, kumita pa rin + surveys","","Ano ang trabaho?","Tumatakbo ang app sa background ng phone / computer at ibinabahagi ang hindi nagagamit na internet. May surveys at games din — piliin ang gusto mo. Walang VPN / proxy; isang device bawat bahay.","","Magkano ang kikitain?","Mga $0.20 bawat GB na na-share, surveys $0.25-$2. Ilang dolyar kada buwan — side money, hindi sahod.","","Paano mag-withdraw?","Sa $5 lang via PayPal / Bitcoin / gift card. PayPal fee ~4% (min $0.25), Bitcoin $2 flat. Karaniwang dumarating ang PayPal sa loob ng 24-48 oras.","","Para sa Bangladesh: hindi makakatanggap ng PayPal doon, kaya tingnan ang Bitcoin / gift card option bago sumali.","","Referral bonus: sumali gamit ang link ko at makakakuha ka rin ng hanggang $3 — $1 sa unang payout, $1 sa pangalawa, $1 sa pangatlo. Walang instant na $1 sa signup.","","Sumali: [APNA LINK YAHAN]","Ito ang referral link ko — kikita ako ng 10% ng withdrawals mo habambuhay, hindi mababawasan ang pera mo, hiwalay itong binabayaran ng kumpanya.","","Channel: https://t.me/+s3GFwEYN0E1lMGQ9","May-ari: @noxvaita"].join("\n"),
+id:["Pawns.app — Tidak melakukan apa-apa, tetap menghasilkan + survei","","Apa pekerjaannya?","Aplikasi berjalan di latar belakang ponsel / komputer dan membagikan internet yang tidak terpakai. Ada survei dan game juga — pilih yang kamu suka. Tanpa VPN / proxy; satu perangkat per rumah.","","Berapa penghasilannya?","Sekitar $0.20 per GB yang dibagikan, survei $0.25-$2. Beberapa dolar sebulan — uang sampingan, bukan gaji.","","Bagaimana cara menarik?","Hanya di $5 via PayPal / Bitcoin / gift card. Biaya PayPal ~4% (min $0.25), Bitcoin $2 flat. PayPal biasanya tiba dalam 24-48 jam.","","Untuk Bangladesh: PayPal tidak bisa diterima di sana, jadi periksa opsi Bitcoin / gift card sebelum bergabung.","","Bonus referral: gabung lewat link saya dan kamu juga dapat hingga $3 — $1 pada pembayaran pertama, $1 pada kedua, $1 pada ketiga. Tidak ada $1 instan saat daftar.","","Gabung: [APNA LINK YAHAN]","Ini link referral saya — saya mendapat 10% dari penarikanmu seumur hidup, uangmu tidak berkurang, perusahaan membayarnya secara terpisah.","","Channel: https://t.me/+s3GFwEYN0E1lMGQ9","Pemilik: @noxvaita"].join("\n"),
+zh:["Pawns.app — 什么都不做，也能赚钱 + 问卷","","工作是什么？","应用在你的手机 / 电脑后台运行，分享你未使用的网络。还有问卷和游戏 — 选你喜欢的。不要用 VPN / 代理；一个家庭一台设备。","","能赚多少？","每分享 1 GB 约 $0.20，问卷 $0.25-$2。每月几美元 — 副业收入，不是工资。","","怎么提现？","只需 $5 即可通过 PayPal / Bitcoin / 礼品卡提现。PayPal 手续费约 4%（最低 $0.25），Bitcoin 固定 $2。PayPal 通常 24-48 小时到账。","","孟加拉国用户注意：那里无法接收 PayPal，加入前请查看 Bitcoin / 礼品卡选项。","","推荐奖励：通过我的链接加入，你也能得到最高 $3 — 第一次付款 $1，第二次 $1，第三次 $1。注册时没有立即到账的 $1。","","加入：[APNA LINK YAHAN]","这是我的推荐链接 — 我将终身获得你提现金额的 10%，你的钱不会减少，由公司另行支付。","","频道：https://t.me/+s3GFwEYN0E1lMGQ9","频道主：@noxvaita"].join("\n"),
+ru:["Pawns.app — Ничего не делайте и зарабатывайте + опросы","","В чём работа?","Приложение работает в фоне на телефоне / компьютере и делится вашим неиспользуемым интернетом. Есть также опросы и игры — выбирайте, что нравится. Без VPN / прокси; одно устройство на домохозяйство.","","Сколько вы заработаете?","Около $0.20 за каждый переданный ГБ, опросы $0.25-$2. Несколько долларов в месяц — подработка, а не зарплата.","","Как вывести?","Всего при $5 через PayPal / Bitcoin / подарочную карту. Комиссия PayPal ~4% (мин. $0.25), Bitcoin — фиксированные $2. PayPal обычно приходит за 24-48 часов.","","Для Бангладеш: там нельзя получать PayPal, поэтому перед вступлением проверьте вариант Bitcoin / подарочной карты.","","Реферальный бонус: вступайте по моей ссылке и получите до $3 — $1 при первой выплате, $1 при второй, $1 при третьей. Мгновенного $1 при регистрации нет.","","Вступить: [APNA LINK YAHAN]","Это моя реферальная ссылка — я пожизненно получаю 10% от ваших выводов, ваши деньги не уменьшаются, компания платит отдельно.","","Канал: https://t.me/+s3GFwEYN0E1lMGQ9","Владелец: @noxvaita"].join("\n"),
+ur:["Pawns.app — کچھ نہ کریں، پھر بھی کمائیں + سروے","","کام کیا ہے؟","ایپ آپ کے فون / کمپیوٹر پر پس منظر میں چلتی ہے اور آپ کا غیر استعمال شدہ انٹرنیٹ شیئر کرتی ہے۔ سروے اور گیمز بھی شامل ہیں — جو پسند آئے وہ چنیں۔ VPN / پراکسی نہیں؛ ایک گھر میں ایک ڈیوائس۔","","کتنا کمائیں گے؟","فی GB شیئر کرنے پر تقریباً $0.20، سروے $0.25-$2۔ مہینے میں چند ڈالر — اضافی آمدنی، تنخواہ نہیں۔","","نکاسی کیسے ہوگی؟","صرف $5 پر PayPal / Bitcoin / گفٹ کارڈ کے ذریعے۔ PayPal فیس تقریباً 4% (کم از کم $0.25)، Bitcoin $2 فکسڈ۔ PayPal عام طور پر 24-48 گھنٹوں میں آ جاتا ہے۔","","بنگلہ دیش کے لیے: وہاں PayPal وصول نہیں ہو سکتا، اس لیے شامل ہونے سے پہلے Bitcoin / گفٹ کارڈ آپشن دیکھ لیں۔","","ریفرل بونس: میرے لنک سے شامل ہوں اور آپ کو بھی $3 تک ملے گا — پہلی ادائیگی پر $1، دوسری پر $1، تیسری پر $1۔ سائن اپ پر فوری $1 نہیں۔","","شامل ہوں: [APNA LINK YAHAN]","یہ میرا ریفرل لنک ہے — مجھے آپ کی نکاسی کا 10% تاحیات ملے گا، آپ کے پیسے کم نہیں ہوں گے، کمپنی الگ سے ادا کرتی ہے۔","","چینل: https://t.me/+s3GFwEYN0E1lMGQ9","مالک: @noxvaita"].join("\n")
 };
 
 var lang = 'en';
