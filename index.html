@@ -95,6 +95,32 @@ button{font:inherit;cursor:pointer;min-height:44px}
 .stat b{display:block;font-family:"Baloo 2";font-size:21px;line-height:1.1}
 .stat span{font-size:13.5px;color:#c6def3}
 
+/* NoxGift banner */
+.noxgift{margin-top:26px;border-radius:26px;overflow:hidden;color:#fff;box-shadow:var(--shadow);
+  background:linear-gradient(140deg,#2a1454 0%,#4b1d8f 55%,#7a2ea6 100%);border:2px solid #f5c542}
+.noxgift-in{padding:30px 24px 26px;display:grid;gap:18px}
+@media(min-width:860px){.noxgift-in{grid-template-columns:1.15fr .85fr;align-items:center;padding:36px 34px 32px}}
+.noxgift .kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(245,197,66,.16);
+  border:1px solid rgba(245,197,66,.65);color:#ffe08a;border-radius:999px;padding:4px 13px;
+  font-size:14px;font-weight:700}
+.noxgift .kicker svg{width:17px;height:17px}
+.noxgift h2{font-size:clamp(30px,6.5vw,46px);font-weight:800;margin-top:12px}
+.noxgift h2 .gold{color:#ffd84d}
+.noxgift .lead{color:#e9defc;font-size:18px;margin-top:8px;max-width:560px}
+.noxgift .lead b{color:#fff}
+.noxgift-rewards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:460px){.noxgift-rewards{grid-template-columns:1fr}}
+.noxgift-rewards .rw{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:16px;padding:13px 15px}
+.noxgift-rewards .rw b{display:block;font-family:"Baloo 2";font-size:20px;line-height:1.15;color:#ffd84d}
+.noxgift-rewards .rw span{font-size:14.5px;color:#e9defc}
+.noxgift-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:4px}
+.btn-noxgift{background:#f5c542;color:#2a1454;font-size:18px;padding:14px 26px;border-radius:14px}
+.btn-noxgift:hover{background:#ffd84d}
+.btn-noxgift svg{width:22px;height:22px}
+@media(max-width:560px){.btn-noxgift{flex:1 1 100%;justify-content:center}}
+.noxgift .fine{font-size:14.5px;color:#d9c9f5}
+
 section{padding:30px 0 6px}
 .sec-head{margin-bottom:16px}
 .sec-head h2{font-size:clamp(24px,5vw,32px);font-weight:800}
@@ -224,6 +250,27 @@ footer .wrap{display:grid;gap:8px}
 </div></header>
 
 <main class="wrap">
+
+  <!-- NOXGIFT BANNER -->
+  <div class="noxgift">
+    <div class="noxgift-in">
+      <div>
+        <span class="kicker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M12 8v13"/><path d="M12 8s-4.5.2-4.5-2.4C7.5 3.4 10.6 3 12 8zM12 8s4.5.2 4.5-2.4C16.5 3.4 13.4 3 12 8z"/></svg>Our own Telegram game — NoxGift</span>
+        <h2>Play free. Win coins.<br><span class="gold">Cash out real money.</span></h2>
+        <p class="lead">Spin free every day, open your free daily box, and finish easy daily tasks to collect Nox Coins. <b>1,000 coins = $1</b> — withdraw via <b>USDT, UPI or Telegram Stars</b>.</p>
+        <div class="noxgift-cta">
+          <a class="btn btn-noxgift" href="https://t.me/NoxGift_bot/Play" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 19 19.3c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.5.4-.9.4l.3-4.6L18.5 7c.4-.3-.1-.5-.6-.2L7.6 13.3 3.2 11.9c-1-.3-1-1 .2-1.4l17.3-6.7c.8-.3 1.5.2 1.2.8z"/></svg>Play NoxGift free</a>
+          <span class="fine">Free to start inside Telegram — no deposit, no wallet connect.</span>
+        </div>
+      </div>
+      <div class="noxgift-rewards">
+        <div class="rw"><b>Up to 50 coins</b><span>Free daily spin, every single day</span></div>
+        <div class="rw"><b>Up to 500 coins</b><span>Free daily box — one lucky open can jump your balance</span></div>
+        <div class="rw"><b>Easy daily tasks</b><span>Daily streak coins — Day 1 = 1 coin, up to Day 7 = 7 coins</span></div>
+        <div class="rw"><b>Premium &amp; rare NFT gifts</b><span>Telegram Premium and rare NFT gift giveaways inside the game</span></div>
+      </div>
+    </div>
+  </div>
 
   <!-- TODAY'S OFFER -->
   <section id="today">
